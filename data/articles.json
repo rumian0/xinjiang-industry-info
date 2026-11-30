@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:57:26.912337+00:00",
-  "count": 355,
+  "generated_at": "2026-11-30T20:53:43.127048+00:00",
+  "count": 361,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -6718,6 +6718,122 @@
       "region": "tulufan",
       "industry_tags": [
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "803f8ae7135d21e334be8b1f955de06d",
+      "title": "拆违建清杂物除隐患 火车西站街道老旧小区“颜值”再提升",
+      "summary": "经开区网讯（文图/谭凌铃通讯员王思媛）11月24日，乌鲁木齐经济技术开发区（头屯河区）火车西站街道东林街社区六街小区内，铁锹起落、杂物搬运、拆除敲击的声响交织在一起，处处都是忙碌的身影。当天，火车西站街道统筹街道及各社区力量，在东林街社区集中开展私搭乱建拆除、环境卫生清扫、积存垃圾清运专项攻坚整治行动，集中破解老旧小区环境治理难题，切实改善居民居住环境。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202611/e0f576d7ea3c4136809ea6abfbda82dd.shtml",
+      "published_at": "2026-11-30",
+      "collected_at": "2026-11-30T20:48:37.506678+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c9a671380cc9b78f1c5ad3b685041dff",
+      "title": "强基赋能砺巾帼 履职担当护万家——经开区（头区）新任社区（村）妇联主席培训班顺利举办",
+      "summary": "经开区网讯（文图/马晨曦）为进一步提升基层妇联干部政治素养、业务水平和履职能力，不断夯实妇联基层组织战斗堡垒。近期，乌鲁木齐经济技术开发区（头屯河区）委组织部、妇联在软件园创智大厦举办新任社区（村）妇联主席专题培训。本次培训在上级妇联支持下，采取“线下授课+实地观摩+情景推演+线上自学”立体化教学模式，为辖区基层妇联骨干送学赋能。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202611/7eee282683d84934812609784b1847ea.shtml",
+      "published_at": "2026-11-30",
+      "collected_at": "2026-11-30T20:48:39.519566+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4ca3fd592e059e76ee21bc6ec9ee0851",
+      "title": "【小巷总理·经开招式】海涛：一把钥匙开一把锁 破解“陌生人社区”治理考题",
+      "summary": "经开区网讯（文图/谭凌铃） 提及乌鲁木齐经济技术开发区（头屯河区）白鸟湖街道通达街社区，“新”是最鲜明的标签。辖区9个住宅小区均为近年交付的新楼盘，楼房新、设施新，社区也于2025年12月全新成立。崭新的硬件配套之下，一道基层治理难题却亟待破解：邻里互不熟悉、鲜有往来，是典型的“陌生人社区”，邻里摩擦、民生诉求集中显现。如何聚拢民心，让居民从“同住一个小区”转变为“共建一个家园”，是通达街社区党总…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202611/946c703d72b5438db795614e70b85de7.shtml",
+      "published_at": "2026-11-30",
+      "collected_at": "2026-11-30T20:48:41.798890+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "59411d267fe4d5c014d100849e5a6d8a",
+      "title": "前十个月物流需求向新 新动能支撑明显 - 中央要闻",
+      "summary": "中国物流与采购联合会今天（ 11月28日）发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202611/ac8f879685ed4e94a26797437d7d1502.shtml",
+      "published_at": "2026-11-11T00:00:00+08:00",
+      "collected_at": "2026-11-30T20:50:13.269780+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e4ad2b0857df8a3d1c2177ed9d5f08d6",
+      "title": "贴息“及时雨”助力安居梦圆——新疆推动居民购房贷款贴息政策落地观察 - 政务动态",
+      "summary": "“购房贷款贴息政策打消了购房者的顾虑，看房客户和新房销售明显增加。”自10月1日居民购房贷款贴息政策实施以来，新疆湘恒房地产有限公司销售部部长王志强明显感受到了变化，“客户从看房到决定买房的时间明显缩短，问得最多的是能不能享受贴息、能享受多少。”",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202611/f971d17cc7724b8f8c2761a3356e6a42.shtml",
+      "published_at": "2026-11-11T00:00:00+08:00",
+      "collected_at": "2026-11-30T20:50:31.300126+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e0dc5e8ef8ff331f4dbb3511b86c90a6",
+      "title": "艾尔肯·吐尼亚孜在准东经济技术开发区调研时强调 加压奋进 全力完成全年目标任务 - 政务动态",
+      "summary": "本报昌吉 11月29日讯 石榴云/新疆日报记者张艳芳报道：29日，自治区党委副书记、自治区主席艾尔肯·吐尼亚孜来到准东经济技术开发区，深入有关企业调研重大项目建设、煤化工产业绿色低碳转型等，现场办公协调解决企业诉求。他强调，要深入贯彻落实党的二十届五中全会精神，完整准确全面贯彻新发展理念和新时代党的治疆方略，按照自治区第十一次党代会部署要求，找准增长点、突破点、支撑点，加压奋进、冲刺攻坚，全力以赴…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202611/9acc9931eaf147eca96cd472fcdf9cdb.shtml",
+      "published_at": "2026-11-11T00:00:00+08:00",
+      "collected_at": "2026-11-30T20:50:39.536887+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "mineral"
       ],
       "content_type": "news",
       "status": "pending",
