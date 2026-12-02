@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T05:29:13.401209+00:00",
-  "count": 375,
+  "generated_at": "2026-12-02T18:58:05.269846+00:00",
+  "count": 385,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7101,6 +7101,199 @@
       "collected_at": "2026-12-02T05:25:59.483054+00:00",
       "region_group": "nanjiang",
       "region": "bayin",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "51143a24a2fcbbc2e2e10adf72f48e2a",
+      "title": "关于征集自治区中小企业公共服务典型案例的通知",
+      "summary": "各中小企业服务机构： 为深入落实《工业和信息化部关于健全中小企业公共服务体系的指导意见》有关要求，充分发挥优质服务机构引领带动作用，总结推广服务中小企业的好经验、好做法，挖掘一批模式新、举措实、成效好、可复制、可推广的服务典型，进一步提升中小企业服务精准化、专业化水平，自治区工业和信息化厅现面向全区征集中小企业公共服务典型案例，择优汇编案例集进行宣传展示。现将有关事项通知如下： 一、征集对象 全区…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅-通知公告",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202612/39f7f46576ce4ebd9288f626a89325c6.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:51:56.354125+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3d901e5794067d5f5c8a6230ed3064a1",
+      "title": "关于征集自治区优质中小企业发展典型案例的通知",
+      "summary": "各相关中小企业： 为深入贯彻落实《优质中小企业梯度培育管理暂行办法》等政策要求，持续加大优质中小企业宣传推广力度，充分发挥优质中小企业示范引领作用，讲好我区专精特新企业成长故事，挖掘一批专业化、精细化、特色化、创新型特征突出、创新动能强劲、发展成效显著、借鉴意义强的企业典型，引导更多中小企业专精特新发展，自治区工业和信息化厅现面向全区征集优质中小企业发展典型案例，择优汇编典型案例集，适时开展宣传推…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅-通知公告",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202612/e13f641023094cfe99139c10013f7dac.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:51:58.728820+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8ebb1e2d1f0f9f567fdc521382b61f14",
+      "title": "雪假去哪儿？经开区这场推荐会给出60个答案",
+      "summary": "经开区网讯（文图/郭昌龙）11月27日，乌鲁木齐经济技术开发区（头屯河区）上海路青少年活动中心多功能厅内气氛热烈。乌鲁木齐市第136中学五年级学生朱柳晨手持崭新的研学手册，迫不及待地和同学交流期待：“地矿博物馆的矿石、科学馆的实验，我都想去体验！”一旁的家长代表孙吉星，早已将重点内容详细记录在笔记本上。当天，经开区（头区）教育系统“雪悦经开·筑梦向未来”雪假研学推介会顺利举办，来自辖区各中小学的德…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/568d25e15bb14c8793d77a8bffe80075.shtml",
+      "published_at": "2026-12-02",
+      "collected_at": "2026-12-02T18:52:57.395137+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e5df55814167e1ab73fdf70317ed4dcf",
+      "title": "【小巷总理·经开招式】张甜：以“融”破题，探索旧巷子里的善治新路",
+      "summary": "夜幕降临，乌鲁木齐经济技术开发区（头屯河区）北站东路街道丰北社区“小巷夜校”里的灯准时亮起。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/344550b508bc49448baac7af49c62e0a.shtml",
+      "published_at": "2026-12-02",
+      "collected_at": "2026-12-02T18:52:59.601931+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3ee095efefa96c47092959e2b8c10261",
+      "title": "五中全会精神在基层丨党建轮值聚合力 办好群众身边暖心事",
+      "summary": "11月25日一大早，国网新疆电力有限公司乌鲁木齐供电公司市北供电分公司（以下简称“市北供电分公司”）的工作人员王润泽和汝冬，又跟着乌鲁木齐经济技术开发区（头屯河区）中亚南路街道海滨社区党委副书记昌诗雨，到辖区高龄老人家中检查用电安全。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/3b234cbcb7ab41a5bb7ad5a388051e36.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-02T18:53:03.264669+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "energy"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b8ad240c9461d861309fbca58e0eeb13",
+      "title": "2026年喀什地区本级财政专户资金增值保值项目公开招标公告（招标编号：KSMYCG2026-132） - 通知公告",
+      "summary": "项目所在地区：新疆维吾尔自治区喀什地区 一、招标条件 2026年喀什地区本级财政专户增值保值项目已完成备案，招标人为喀什地区财政局。本项目已具备招标条件，现招标方式为公开招标。 二、项目概况和招标范围 项目名称：2026年喀什地区本级财政专户资金增值保值项目（详见招标文件）。 资金存放主体：地区财政局 代理机构：喀什铭远建设工程项目管理咨询有限公司 三、投标人资格要求 2026年喀什地区本级财政专…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/fa775056040349cd935b1d280fd65d9b.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:54:14.157243+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4d40a43e82f39dcbbd7da75329032c1f",
+      "title": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人 - 中央要闻",
+      "summary": "新华社厦门 12月2日电（记者伍岳、邰晓安）12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/dafd0c6a27534f9b93840949b711d5fe.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:54:36.106099+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3eefc23055d5627bb3a47818db1366fc",
+      "title": "货物走得快 产业扎下根 - 县市信息",
+      "summary": "集中分拣发往南疆的快递包裹，对接海外采购商，输送国产汽车出海 ……走进中国（新疆）自由贸易试验区喀什片区，繁忙的物流贸易场景，映照着这座城市日益活跃的商贸往来。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/5be6dc798e684d619dd56af69e14e975.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:54:40.541259+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7d5db76d427abc211ed7438e27ea3aa7",
+      "title": "势头好 空间大 新疆科创如何把潜力变成实力 - 政务动态",
+      "summary": "12月1日，新疆钵施然智能农机股份有限公司工作人员在生产线上巡检。该企业以技术创新驱动产品升级，生产的农机畅销国内外。□石榴云/新疆日报记者 邹懿摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/f47b5f9b24aa44fa82d236d33a8fa944.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:54:52.446207+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fa933e4cb30275e7da5d126dd7517532",
+      "title": "陈小江艾尔肯·吐尼亚孜会见 中国华能集团董事长白勇总经理钟国东 张迎春参加会见 - 政务动态",
+      "summary": "本报乌鲁木齐 12月1日讯 石榴云/新疆日报记者王兴瑞、刘毅报道：12月1日，自治区党委书记陈小江、自治区主席艾尔肯·吐尼亚孜在乌鲁木齐会见了中国华能集团董事长白勇、总经理钟国东。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/95440cbdf04449b4b4fe9e4ba21c0eae.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T18:54:54.412290+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
       "industry_tags": [
         "enterprise"
       ],
