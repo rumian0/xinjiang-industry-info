@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T12:48:35.337292+00:00",
-  "count": 371,
+  "generated_at": "2026-12-02T05:29:13.401209+00:00",
+  "count": 375,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7025,6 +7025,84 @@
       "region": "kashen",
       "industry_tags": [
         "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6390aed5f949eb7165930409d895bc5a",
+      "title": "2000余台“新疆造”智能农机驰骋全国农田 - 农业农村动态",
+      "summary": "面向孜然、花生等特色作物研发的多款智能收获装备陆续推向市场， 2000余台新生产机型收获机械奔赴全国多个农业主产区投入作业。今年，新疆新研牧神科技有限公司以智能制造为抓手，持续丰富农机产品矩阵，织密全国农机化服务保障网络，以智能化、绿色化农机装备供给助力农业产业提质增效。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/e8eab82063534867bbf4f13cd31f643a.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T05:23:35.770455+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "52e47e1e43a74db842e598fe6e95cb6f",
+      "title": "巴州公安交管首个“AI+3D”直播“122全国交通安全日”启动仪式举行",
+      "summary": "现场观众看直播参与有奖答题。（记者 景丽君 摄） 1日11时，巴州公安交管首个“AI+3D”直播“122全国交通安全日”启动仪式在新疆科技学院举行。 本次活动采用3D虚拟直播，现场大屏实时连线交管直播间，打通线上线下、场内场外传播渠道，为州文明办、州交通运输局、人保财险巴州分公司、新疆科技学院等多家单位代表，外卖骑手，在校学生等共300余名现场观众及广大网友，带来一场可观、可感、可参与的交通安全“…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/1994a65abb26411e838846cc77d4c7b4.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T05:25:46.325097+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ff1884a328fd22e1a96eb1e71f5a8b1a",
+      "title": "成群赤狐现身博斯腾湖畔红柳滩",
+      "summary": "赤狐现身博斯腾湖畔红柳滩。（记者 杨柳青 摄） 冬日，成群野生赤狐现身环博斯腾湖红柳滩，为湖畔增添了一抹灵动的色彩。 11月28日，记者在博斯腾湖环线途中，多次偶遇赤狐群。其中一只赤狐，尾巴蓬松，一身暖棕色皮毛、耳尖乌黑，尾尖带着标志性的一撮白毛，在碎石滩上低头嗅探觅食，时不时驻足警觉张望；在远处的红柳林中，还有好几只赤狐来回穿梭。 经常到环博斯腾湖公路游玩的梨城市民姚丽霞告诉记者，往年来这里，大…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/08ff6abfb2b24e1e97963e7f9410a222.shtml",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "collected_at": "2026-12-02T05:25:48.651576+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "73562d4f675ef836fec4d691c67b217f",
+      "title": "巴州文旅资源推介会走进河北邯郸",
+      "summary": "29日，由巴州文化体育广播电视和旅游局、河北省援疆工作前方指挥部、邯郸市援疆工作前方指挥部共同举办的“赴冰雪之约·游壮美巴州”巴州文旅资源专场推介会在河北省邯郸市成功举办。巴州文旅系统、各县市景区、文旅企业推介团队，与邯郸市文旅部门、旅行社协会、文旅企业、媒体代表等齐聚一堂，共话合作、共拓市场。 推介会上，巴州文旅推介官、各重点景区推介官、冬季旅游资源推介官轮番登台，围绕巴州冬季特色文旅产品进行推…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/d04bd72c1c4445208aa178d5bd6a1ac0.shtml",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "collected_at": "2026-12-02T05:25:59.483054+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
