@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T18:58:05.269846+00:00",
-  "count": 385,
+  "generated_at": "2026-12-03T09:55:08.267433+00:00",
+  "count": 399,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7296,6 +7296,278 @@
       "region": "wulumuqi",
       "industry_tags": [
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fff9359be014f9d5e7832eb34d1d07ad",
+      "title": "疆味入沪，云端赶集！2026新疆名优特农产品上海交易会将于12月4日启幕 - 农业农村动态",
+      "summary": "2026新疆名优特农产品上海交易会将于12月4日至7日在上海农业展览馆举行。本届交易会以“疆味入沪，云端赶集”为主题，采取线上线下联动方式，通过品牌展示、产销对接、直播推介和线上销售等形式，推动新疆名优特农产品拓展上海及长三角市场。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/107d633ceec247d19564a5417123562b.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:48:55.995529+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fe408e2c2449da6a8ca24baa17ddd02e",
+      "title": "中巴农副产品“绿色通道”开通 - 农业农村动态",
+      "summary": "本报乌鲁木齐 12月2日讯石榴云/新疆日报记者黑宏伟从乌鲁木齐海关获悉：12月1日16时34分，5辆满载新疆核桃的货车和2辆装载巴基斯坦松子的货车，先后从中国与巴基斯坦唯一陆路口岸——红其拉甫口岸出境入境，标志着中国—巴基斯坦边境口岸农副产品快速通关“绿色通道”正式开通。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/418307f559d346fbad60778d74ee0360.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:48:57.282904+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "transport_logistics",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7470198fd6bbb9be682521861bdb6338",
+      "title": "加强现代农事综合服务中心建设 - 农业农村动态",
+      "summary": "本报乌鲁木齐 12月2日讯石榴云/新疆日报记者赵悦报道：近日，《新疆维吾尔自治区关于加强现代农事综合服务中心建设的实施方案》（以下简称《实施方案》）出台，为“十五五”期间我区现代农事综合服务提质扩面指明了路径。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/60b316be378b4e74a8803dd149a8af3f.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:48:59.285895+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a50fd1190d4f9a497dd91e31292cae2f",
+      "title": "2026年“宪法进农村”主场活动在江西兴国举办 - 农业农村动态",
+      "summary": "本网讯 12月2日，农业农村部、司法部、共青团中央、全国妇联、江西省人民政府在江西省赣州市兴国县长冈乡长冈村共同举办2026年“宪法进农村”主场活动。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/e727b05ba6fd4a99bfdd39961e8edf74.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:49:02.509731+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "40ca6f5a98cc6ff79e6a127624afcbdd",
+      "title": "第十二届中德农业周在河北省石家庄市开幕 - 农业农村动态",
+      "summary": "本网讯 12月1日，第十二届中德农业周活动在河北省石家庄市开幕。来自中德两国农业部门、德国驻华使馆、河北等地方农业农村主管部门和双方科研机构、行业协会、企业的百余名代表参加开幕式及相关活动。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/16f825c20d944530ad36331978c8ba8f.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:49:05.974425+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d8242396de1cdead093e330cf3a49829",
+      "title": "羽动经开 乐享健身 乌鲁木齐“红山杯”羽毛球公开赛火热开赛",
+      "summary": "经开区网讯（文图/马晨曦） 近日，乌鲁木齐市 “红山杯”全民健身公开赛羽毛球比赛在杨军羽毛球俱乐部翎速 YONEX 主题馆开赛。开幕式上，乌鲁木齐经济技术开发区（头屯河区）委常委、宣传部部长王新伟受邀出席，宣布赛事开幕。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/bbe9d878c2ca40a6b09a2033d0e2b011.shtml",
+      "published_at": "2026-12-03",
+      "collected_at": "2026-12-03T09:49:09.775088+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "37a03034ebeb04baafa23cd516de3964",
+      "title": "科普筑梦 产研同步 经开区机器人9S中心激活科创新动能",
+      "summary": "经开区网讯（文图/郭昌龙） 11 月 27 日，乌鲁木齐经济技术开发区（头屯河区）机器人 9S 中心内科技氛围浓厚：机器人乐队奏响乐曲，人形机器人随节奏翩然起舞，四足机器狗灵活跨越障碍。不少中小学生围站在操作台旁亲手操控智能设备，现场惊叹声此起彼伏。作为自治区“人工智能 + ”行动重点示范项目，新疆首家全业态机器人 9S 中心，跳出机器人展示、售卖的传统模式，集服务运维、科普研学、产业落地于一体，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/84854cb3e7cb4fb7a63059c98b2555d8.shtml",
+      "published_at": "2026-12-03",
+      "collected_at": "2026-12-03T09:49:10.940672+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6dc2bf058de5978f3d9b9d71bfc069c7",
+      "title": "补空白、延链条！经开区超大口径螺旋焊管项目正式投产",
+      "summary": "经开区网讯（文图/郭昌龙） 12 月 1 日，君诚泰屿新材料科技（新疆）有限公司管材及新能源支架生产基地项目首条螺旋焊管生产线，在乌鲁木齐经济技术开发区（头屯河区）正式投产。作为乌鲁木齐市钢铁产业链延链、补链、强链的重点标杆项目，该项目的落地投产，将填补新疆超大口径管道制造领域产业空白，推动本地钢铁深加工产业从“原料外销”向“成品智造”转型升级。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/6c42960289af45a9b76b07771938c8f4.shtml",
+      "published_at": "2026-12-03",
+      "collected_at": "2026-12-03T09:49:15.787860+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "energy",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "80471a3843e5622b50f11c64078e4416",
+      "title": "贾林·努尔哈米提在州直经济部门调研",
+      "summary": "12月1日，伊犁州党委副书记、州长贾林·努尔哈米提到州工业和信息化局、州商务局、州财政局调研。他强调，要深入学习贯彻习近平经济思想，锚定党中央赋予新疆的“五大战略定位”，更好统筹发展和安全，坚定信心、加压奋进，加快建设具有伊犁特色和优势的现代化产业体系，推动从通道经济向枢纽经济转型，全力以赴冲刺全年各项目标任务。 在州工业和信息化局，贾林 ·努尔哈米提实地察看伊犁中小企业公共服务平台、伊犁民营经济…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "伊犁哈萨克自治州-政务动态",
+      "source_url": "https://www.xjyl.gov.cn/xjylz/c112425/202612/4d070f4b9553440da6bb9f4761debc12.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:50:09.065755+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "64bb9bb62806ad0d62edbbeed1b9f688",
+      "title": "喀什地区2026年“才聚喀什·智惠丝路”招才引智公告 - 通知公告",
+      "summary": "为深入推进人才强喀战略，实施“才聚喀什·智惠丝路”招才引智工作，加快集聚优秀人才，助力地区经济社会高质量发展，喀什地区研究决定面向全国引进企事业单位急需紧缺人才214人，其中：事业单位206人，企业8人。现就有关事项公告如下：",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/a302b05f6d3a4cd49949fe9053629814.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:50:45.536278+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "68f3c4b7a0bb1aa7af6cc2c53ae85b85",
+      "title": "喀什地区商务局关于拟同意中航油新疆航空油料有限公司喀什分公司、莎车供应站、塔什库尔干供应站等3家企业办理成品油零售经营批准证书的公示 - 通知公告",
+      "summary": "经我局研究，拟同意为中航油新疆航空油料有限公司喀什分公司、莎车供应站、塔什库尔干供应站等3家企业办理成品油零售经营批准证书（具体信息详见附件）。为接受社会监督，确保审批工作公平、公正、公开，现对该事项予以公示，广泛征求社会各方面意见，有关事项通告如下： 一、公示期限内，任何部门、单位及个人对公示对象有异议的，均可通过来人、来电、来信等合法方式，向喀什地区商务局如实反映相关情况； 二、反映情况需实事…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/d9aaf870188344c5a027f58914111d8f.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:50:47.011357+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "341b4dbaecd233c0a190ea9629d8fbc4",
+      "title": "丁薛祥将出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛 - 中央要闻",
+      "summary": "喀什地区2026年“才聚喀什·智惠丝路”招才引智公告 [2026-12-03] 喀什地区商务局关于拟同意中航油新疆航空油料有限公司喀什分公司、莎车供应站、塔什库尔干供应站等3家企业办理成品油零售经营批准证书的公示 [2026-12-03] 喀什地区商务局关于对喀什地区2026年第五批拟新建加油站的公示 [2026-12-03] 2026年喀什地区本级财政专户资金增值保值项目公开招标公告（招标编号：…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/62987eaaca9a47e79d8ac79feb3c3e5c.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:51:10.673596+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3c4b3c1d42b56c4e250a8b92e4f649b8",
+      "title": "湖光生态美 飞鸟入画来 初冬博斯腾湖成休闲好去处",
+      "summary": "沙鸥在博斯腾湖湖面觅食休憩，为清冷的冬日湖景增添了勃勃生机。（记者 杨柳青 摄） 初冬时节，晴好天气加持，博斯腾湖尽显冬日静谧绝美风光。11月28日，记者在博斯腾湖环湖公路沿线看到，大漠沙滩、澄澈湖水、湛蓝长空相映相融，成群候鸟翩跹，勾勒出清新灵动的冬日生态美景。沿线各个观景点位景致各异，吸引大批市民、游客驱车前来打卡赏景、亲近自然。 暖阳铺洒湖畔，一望无际的金色沙丘绵延起伏，与浩渺无垠的湖水相依…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/7604bb15ad154e41b44405663f4e09c0.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:51:40.064204+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "139fbe16b0b8b2c07aca94ff09e141e6",
+      "title": "高昌区肉苁蓉产业高质量发展座谈交流会（恰特喀勒乡专场）召开",
+      "summary": "吐鲁番市融媒体中心讯（文 /图通讯员宋盼盼）11月28日，高昌区肉苁蓉产业高质量发展座谈交流会（恰特喀勒乡专场）在恰特喀勒乡阿依库勒村召开。相关部门负责人、种植户代表及加工企业负责人齐聚一堂，共商产业发展大计，推动肉苁蓉产业提质增效，以特色产业赋能乡村振兴。 座谈会上，恰特喀勒乡主要负责人汇报全乡肉苁蓉产业发展情况，介绍产业成效与当前面临的实际问题；村第一书记、种植户、合作社负责人分别围绕村级产业…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/1e50b1f4e4744345b5883d96054a2df9.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-03T09:52:40.747836+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
