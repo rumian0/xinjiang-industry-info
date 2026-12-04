@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:41:13.185951+00:00",
-  "count": 400,
+  "generated_at": "2026-12-04T11:58:50.108783+00:00",
+  "count": 416,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7585,6 +7585,320 @@
       "collected_at": "2026-12-03T22:36:01.005302+00:00",
       "region_group": "quanjang",
       "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2f67160fed042afbe218867c78fd1ee2",
+      "title": "强化业务培训 提升履职能力 推动可再生能源重点工作落地见效",
+      "summary": "为深入贯彻落实国家和自治区可再生能源领域最新政策， 提升 各地 （州、市）及电网企业 把握 政策能力 ， 近日 ，自治区发展改革委、能源局 会同自治区住建厅在 乌鲁木齐 召开可再生能源领域业务培训会 ， 各地（州、市）发展改革委 、 电网企业有关负责同志 及 业务骨干 在 当地 分会场视频 参加培训。 培训期间， 自治区发展改革委、能源局 通报了各地（州、市） 2026 年新能源利用率、大基地建设…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区发展和改革委员会-能源信息",
+      "source_url": "https://xjdrc.xinjiang.gov.cn/xjfgw/c108386/202612/3a35dc07056649e78f8e021f14205560.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:51:06.858847+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "energy"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a94bb0f222e01d8a96db693fedf0e4c6",
+      "title": "弘扬宪法精神 筑牢法治根基护航新型工业化高质量发展——自治区工业和信息化厅扎实开展2026年“宪法宣传周”系列活动",
+      "summary": "在第十三个国家宪法日来临之际，为深入学习贯彻习近平法治思想，大力弘扬宪法精神，助力法治工信建设走深走实，自治区工业和信息化厅统筹谋划、多维发力，组织开展宪法宣传周启动仪式、专题讲法、企业云端普法等内涵丰富、形式多元的系列主题活动，坚持把宪法精神贯穿工信业务全过程，以良法善治护航全区新型工业化高质量发展。 坚持示范引领，夯实依法行政思想根基。切实履行推进法治建设第一责任人职责，厅党组书记、副厅长朱大…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/gxdt/202612/0b8cfa5c2b674dad89db7b26ed4f0b6c.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:51:12.721247+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0a5b8a14815d94d837b37ff8b77b8ca9",
+      "title": "自治区商务厅与塔吉克斯坦政府代表团召开企业座谈会 - 商务动态",
+      "summary": "12 月 2 日，自治区商务厅与塔吉克斯坦访疆代表团召开企业座谈会。塔经济发展和贸易部、交通部、税务委员会、海关署、出口署等部委代表，商务厅相关处室负责人及 15 家自治区企业代表参会。会议由商务厅党组成员、副厅长王亚主持。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区商务厅",
+      "source_url": "https://swt.xinjiang.gov.cn/xjswt/c114329/202612/43843406c642428bb452f36ec0a2f2a0.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:51:59.990395+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2ae8995fbc01e51eb995f14eb3e11450",
+      "title": "自治区乡村休闲农业2026年“冬戏雪”精品景点线路 - 农业农村动态",
+      "summary": "为推进 “旅游兴疆”战略，发掘乡村多重价值， 满足城乡居民 “雪假”、“元旦”等节日节点乡村休闲旅游消费需求 ，自治区农业农村厅梳理出 5条“冬戏雪”休闲农业精品景点线路，现予以公布，具体为： 1.乌鲁木齐市乌鲁木齐县雪欢乐之旅： 丝绸之路国际滑 雪场 → 天山乌鲁木齐河源 1号冰川 → 南山西白杨沟 草原风情 。 乌鲁木齐市乌鲁木齐县水西沟镇丝绸之路国际度假区丝绸之路国际滑雪场，坐落于天山山脉，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/3edd2c51e2154a4db7f14c7b2aa4ef72.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:52:36.296644+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "632fa23e0b8d9efacaa0c0228f4c027b",
+      "title": "2026年新疆名优特农产品上海交易会在沪隆重开幕 - 农业农村动态",
+      "summary": "开幕式现场庄重 有序，气氛 热烈。新疆维吾尔自治区人民政府 副秘书长刘旭 在致辞中向各位领导、来宾表示热烈欢迎，向 上海 市长期支持新疆 “三农”工作表示感谢。他介绍，新疆是丝绸之路经济带核心区、我国向西开放桥头堡，也是全国优质农牧产品重要供给基地、享誉国内外的“瓜果之乡”。党的十八大以来，在以习近平同志为核心的党中央坚强领导下，在上海市等援疆省市大力支持下， 新疆 加快农业转型升级和现代化建设，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/69937df9ffe84f1891d6b27049de4401.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:52:39.373252+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a27d19ae9c61998e979588798c26f84d",
+      "title": "“让科技沉浸泥土”——农业农村领域代表讲述“科技兴农”故事 - 农业农村动态",
+      "summary": "农业现代化，关键是农业科技现代化。近年来，我国粮食年产量站上 1.4万亿斤新台阶，棉油糖、肉蛋奶、果菜鱼等重要农产品稳定供给，农业综合生产能力和质量效益持续提升。这些成绩的取得，离不开农业科技的有力支撑。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/199e9ba4fc1c463e94811f886c197e6b.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:52:41.513732+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a63c936483fc0494e583e9993032d85c",
+      "title": "补齐基层监管技术短板 经开区拧紧特种设备“安全阀”",
+      "summary": "经开区网讯（文图/蔡嘉敏）为精准防范化解特种设备领域安全隐患，压紧压实企业安全生产主体责任，近日，乌鲁木齐经济技术开发区（头屯河区）市场监督管理局创新监管思路，打造全市首个技术专家常驻、深度参与隐患排查的特种设备监管新模式。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/4ffa8991c5ef45c2a2249288093541f7.shtml",
+      "published_at": "2026-12-04",
+      "collected_at": "2026-12-04T11:52:44.341341+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b31f7c39ae39d519ee835413fb2645c3",
+      "title": "百日逐梦燃赛场 文体相融促交融 经开区“石榴籽杯”篮球联赛落幕",
+      "summary": "经开区网讯（文图/郭昌龙）11月28日，乌鲁木齐经济技术开发区（头屯河区）砂之船（乌鲁木齐）奥莱人声鼎沸，“维泰筑梦奋斗有我”2026经开区（头区）“新疆是个好地方·石榴籽杯”篮球联赛第二赛季决赛暨闭幕式在此举行。辖区篮球健儿齐聚赛场，上演巅峰对决，为这场历时百余日的赛事画上圆满句号。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/58e46ba8f31842e18c8eb5371533df50.shtml",
+      "published_at": "2026-12-04",
+      "collected_at": "2026-12-04T11:52:46.207344+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ec227426cf54d6d617b32afb369ec484",
+      "title": "【招商兴产 链聚经开】一人一专长、一线一担当，经开青年实干赋能产业升级",
+      "summary": "经开区网讯（文/董雪）晚上回到家，孩子在写作业，张婷婷在一旁学政策：什么样的企业适合申报“科小”（科技型中小企业），专精特新要满足哪些条件。白天走访企业、拆解诉求，晚上“补课”，是她的日常。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/d104f6b042574c678cf1dc545ca0fa1b.shtml",
+      "published_at": "2026-12-04",
+      "collected_at": "2026-12-04T11:52:49.167667+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4889b9068351fdf53e72c0a629bf782e",
+      "title": "【小巷总理·经开招式】秦海明： “寸功三招”微光聚暖 ——小事见初心 实干暖民心",
+      "summary": "“守好民生小事，方能稳住社区大事。”老旧小区基础设施老化、居民结构多元、民生诉求繁杂，是基层治理的重点难点。乌鲁木齐经济技术开发区（头屯河区）中亚北路街道喀什西路社区作为辖区典型老旧片区，辖区常住居民5782人，60岁以上老年群体达1075人，独居老人居家安全保障、公共活动场地升级、街巷通行秩序整治等民生问题突出、群众呼声集中。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c8c07bb3c9fc4b669488f98b33faf690.shtml",
+      "published_at": "2026-12-04",
+      "collected_at": "2026-12-04T11:52:50.741327+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5a2bd6d00cba8833cff80727268a94cf",
+      "title": "从注册到投产133天 乌鲁木齐新材料产业链上再添一员",
+      "summary": "12月1日，君诚泰屿新材料科技（新疆）有限公司（以下简称“新疆君诚泰屿公司”）钢铁深加工项目在乌鲁木齐经济技术开发区（头屯河区）正式投产。该企业从注册到投产用时133天，实现“当年落地、当年建设、当年投产”，至此，乌鲁木齐新材料产业集群再添一员。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/f1c862af8f294f538cc52496d7039311.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-04T11:52:54.336590+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "37cf748cb2353507de5f0bf03f3c03f9",
+      "title": "关于江苏余庆堂养生文化有限公司新疆叶城县西合休乡叶开拉合希2号玉石矿矿区生态修复方案审查结果的公示 - 通知公告",
+      "summary": "根据《关于进一步推进和完善矿产资源管理有关工作的通知》（新自然资规〔 2021 〕 3 号）等有关规定，《江苏余庆堂养生文化有限公司新疆叶城县西合休乡叶开拉合希 2 号玉石矿（一区）矿区生态修复方案》通过 专家 审查，现将有关情况进行公示，公示期为自发布之日起 7 个工作日。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/51578d9e704643faabb84d681168df5e.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:54:26.943002+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise",
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bad289ef358eaaa6186cf7cc02daf1ff",
+      "title": "波兰总理图斯克将访华 - 中央要闻",
+      "summary": "喀什地区2026年“才聚喀什·智惠丝路”招才引智公告 [2026-12-03] 关于江苏余庆堂养生文化有限公司新疆叶城县西合休乡叶开拉合希2号玉石矿矿区生态修复方案审查结果的公示 [2026-12-04] 喀什地区商务局关于拟同意中航油新疆航空油料有限公司喀什分公司、莎车供应站、塔什库尔干供应站等3家企业办理成品油零售经营批准证书的公示 [2026-12-03] 喀什地区商务局关于对喀什地区202…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/f0d91a0a0be24f788da8f61377910031.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:54:44.945494+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "71e97c30ac817286a78fa08076d5924d",
+      "title": "巴州掀起“122全国交通安全日”主题宣传活动热潮",
+      "summary": "12月2日，在若羌县中学，民警为学生讲解交通安全知识。（通讯员 阿依努尔 摄） 12月2日是第十五个“122全国交通安全日”，今年的主题是“文明交通共启新程”。连日来，巴州各县市公安交管部门凝聚多方力量共建共治，通过开展形式多样、主题鲜明的交通安全宣传活动，在全州掀起交通安全宣传活动热潮。 12月1日，轮台县在团结广场举行“122全国交通安全日”主题活动，县直各部门、“两客一危一货”运输企业、学校…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/c94a65b56dd84df8893e7371347eafd1.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:55:17.338253+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6a0db5c043003332fe92a6b8a0fcdc79",
+      "title": "巴州9项成果获2025年度自治区科学技术奖",
+      "summary": "自治区科技创新大会12月1日在乌鲁木齐召开。会上，宣读了自治区人民政府关于奖励2025年度自治区最高科学技术奖获奖人员和科学技术奖获奖成果的决定。巴州9项成果获2025年度自治区科学技术奖，充分展现了巴州科技创新工作的扎实成效。 据介绍，巴州此次获奖成果中，自治区技术发明奖一等奖1项，自治区科学技术进步奖二等奖5项、三等奖3项。获奖成果覆盖油气开发、交通基建、电力能源、特色农业、医药健康等多个领域…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/0a152727f08448ce8d0c08cbfa551f50.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:55:25.960568+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "mineral",
+        "transport_logistics",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5577f091ab56ee6e925588dc273f7592",
+      "title": "2026年新疆巴音布鲁克羊区域公共品牌暨巴州特色农产品南京推介会举行",
+      "summary": "千里赴金陵，好物结新缘。2日，以“壮美巴州·味入金陵”为主题的2026年新疆巴音布鲁克羊区域公共品牌暨巴州特色农产品南京推介会举行。来自巴州的优质农牧产品走出新疆、走进长三角，通过品牌首发、专家赋能、现场签约等多元形式，让巴音布鲁克羊在南京收获市场新“朋友圈”。 本次活动由巴州农业农村局主办，巴州畜牧工作站承办。巴州、江苏省、南京市有关部门负责同志，行业协会专家以及长三角餐饮、商超、电商、供应链企…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/7e33c39553be4052bdc3bdfed098a438.shtml",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "collected_at": "2026-12-04T11:55:27.373613+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
       "industry_tags": [
         "agriculture"
       ],
