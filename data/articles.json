@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T05:02:46.779790+00:00",
-  "count": 419,
+  "generated_at": "2026-12-07T21:28:53.433304+00:00",
+  "count": 427,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7962,6 +7962,159 @@
       "industry_tags": [
         "enterprise",
         "mineral",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fa0ad68352413bc58558f582b1a5c3c3",
+      "title": "中国新疆—塔吉克斯坦毗邻地区经贸合作分委会第七次会议举办 - 商务动态",
+      "summary": "12 月 4 日，中塔政府间经贸合作委员会中国新疆—塔吉克斯坦毗邻地区经贸合作分委会第七次会议在乌鲁木齐市召开。会议由自治区人民政府与塔吉克斯坦经济发展和贸易部共同主办，自治区商务厅承办。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区商务厅",
+      "source_url": "https://swt.xinjiang.gov.cn/xjswt/c114329/202612/c433ad7ea5064c19a91ea10038d80354.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T21:22:57.665514+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "443c9fa08a712297f778b744b13beeaf",
+      "title": "路还市民，摊进“合法点”！经开区“五拆”整治有序推进",
+      "summary": "经开区网讯（文图/牛岚） 冬日傍晚，龙海新和居小区侧门桥头路面干净，往日油污不见了踪影。放学的孩子结伴走过，曾经扎堆占道的摊贩已然消失。自乌鲁木齐市开展 “五拆”专项行动以来，乌鲁木齐经济技术开发区（头屯河区）迅速行动，持续推进流动摊贩专项整治以及“五拆”（拆违、拆临、拆乱、拆丑、拆危）攻坚工作。整治腾出了公共空间，也带来新考验：占道摊点清退之后，乱象会不会反弹？经开区（头区）城市管理局坚持拆管并…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/cd45a08a56f44f0a8dc4e6fa40a782bd.shtml",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-07T21:23:36.197763+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6d725577c0b41873c835172693dc3765",
+      "title": "聚力“五拆”整治！清杂物、拆违建、畅通道，机务段路西社区环境整治暖到居民心坎上",
+      "summary": "经开区网讯（文图/郭昌龙） 12 月 2 日清晨，乌鲁木齐经济技术开发区（头屯河区）火车西站街道机务段路西社区十二街小区内一派忙碌景象。社区干部、物业工作人员、志愿者协同发力、集中攻坚，扎实推进“五拆”专项行动，清理积存杂物、拆除私搭乱建、疏通消防通道，全方位清除卫生死角、消除安全隐患，让老旧小区环境面貌焕然一新。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/4e37de8cd4f94f05a009329837c6a872.shtml",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-07T21:23:38.068372+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "40602a5aee0674d0b69844251bffd24c",
+      "title": "传递温度！经开区残疾人自助互助康复服务基地启动",
+      "summary": "经开区网讯（文图/牛岚） 12 月 3 日是第 35 个国际残疾人日。当天，乌鲁木齐经济技术开发区（头屯河区）残疾人联合会在柯坪路西社区阳光家园，启动残疾人自助互助康复服务基地融合活动。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/f02a4f10d77e4b1ebd5dfd10c3995442.shtml",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-07T21:23:39.965150+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7d0d23801d8350c7aab43b5db8e34c4f",
+      "title": "拆违除隐患提颜值，经开区“五拆”专项行动持续发力",
+      "summary": "经开区网讯（文图/李丽郭昌龙） 拆违、拆危、拆临、拆乱、拆丑是消除安全隐患、拓展公共空间的民生举措，也是优化市容环境、提升城市治理效能的务实行动。乌鲁木齐市开展 “五拆”专项行动以来，经济技术开发区（头屯河区）迅速行动、精准施策，持续整治市容乱象，不断优化城市人居环境。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/ae1768edda6c4c009bcdce29ef37b01e.shtml",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-07T21:23:41.885428+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "da56f2f6bfdf39b835db75bb759340ab",
+      "title": "“诗咏天山·八雅雅集”塞外诗词文化雅集点亮书香经开",
+      "summary": "经开区网讯（文图/马晨曦） 12 月 1 日，“诗咏天山·八雅雅集”塞外诗词文化雅集在新疆新华书店知新书城举办。本次活动由乌鲁木齐经济技术开发区（头屯河区）委宣传部主办，新疆新华书店知新书城承办。活动以塞外诗词为脉络，融合诵读展演、非遗书画、国风体验等多元形式，为辖区居民奉上一场韵味悠长的传统文化盛宴，不断丰富“书香经开”品牌内涵。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/6aa5d9e33a1b4addbdc32572d9a2c9fe.shtml",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-07T21:23:43.950122+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1c8baa1a86d2cf51e013f1200aedc817",
+      "title": "银企联动捐赠4.5万元农资助力大庄子村农业生产",
+      "summary": "吐鲁番市融媒体中心讯（通讯员 赵锴）近日，中国农业发展银行吐鲁番市分行联合农发行五家渠兵团分行，联动新疆兵棉天盛棉业有限公司、新疆准噶尔棉麻有限公司，为高昌区艾丁湖镇大庄子村农户送去价值 4.5万元的化肥。 活动现场，工作人员逐一清点分发化肥，将农资直接送到农户手中，同步了解村民当前生产情况与后续种植计划，提醒大家抢抓农时、科学开展施肥管护，全力争取丰产增收。捐赠活动间隙，一行人专程看望驻村工作队…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106221/202612/842e5205fc234203adfef054e05c02a8.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T21:26:28.100335+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "81e68b01ce9403c337d60520d1fa14de",
+      "title": "高昌区与湖南农业大学签约“小组团”援疆项目",
+      "summary": "11月30日，吐鲁番市高昌区与湖南农业大学举行“小组团”援疆项目合作签约仪式。湖南农业大学党委委员、副校长周小毛，吐鲁番市委常委、高昌区委书记朱继坤出席仪式。 签约现场。高昌区融媒体中心记者 阿地力 摄 仪式上，与会人员共同观看 “中华情高昌行”研学活动介绍宣传片，了解高昌区依托厚重历史文化资源打造实景思政研学品牌的实践成果。双方代表签署合作协议，并共同为“音乐思政课名师工作室”揭牌。 据了解，本…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/994f667e50264e5c9afb2af9e8db7e00.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T21:26:33.867375+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
         "agriculture"
       ],
       "content_type": "news",
