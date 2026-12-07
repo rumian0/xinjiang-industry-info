@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T16:55:11.613313+00:00",
-  "count": 416,
+  "generated_at": "2026-12-07T05:02:46.779790+00:00",
+  "count": 419,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -7900,6 +7900,68 @@
       "region_group": "nanjiang",
       "region": "bayin",
       "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "69d854dd8e49425c136950eeba73f5a6",
+      "title": "新疆名优特农产品“香”动上海 - 农业农村动态",
+      "summary": "12月4日，以“新疆是个好地方品味新疆好产品”为主题的2026新疆名优特农产品上海交易会开幕。来自新疆的9大类近千种名优特“品味新疆”农产品，主打绿色、营养、健康、美味，“香”动上海，为市民带来舌尖狂欢。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/078ecb7560d94c839c217908c23633ad.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T04:56:37.339057+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a9ca0d2b608adf150fc8c5726d0fca4f",
+      "title": "产教融合聚合力 边疆试点树样板——巴州推进国家产教融合试点城市建设五年纪实",
+      "summary": "作为全国首批国家产教融合试点城市，五年来，巴州完整准确全面贯彻新时代党的治疆方略，锚定油气生产加工、绿色矿业新材料、纺织服装、新能源、特色农产品、文化旅游、低空经济等主导产业，让教育链、人才链稳稳嵌入产业链、创新链的肌理，“城市承载、行业聚合、企业主体”的协同格局越织越密，“以教促产、以产助教”的鲜活图景，正在塔里木盆地东南缘徐徐铺展。 高位统筹搭框架 政策体系从“多点推进”走向“系统集成” 在巴…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/33cb9f71642946599b80dc3a9d4fd683.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T04:59:10.506462+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "mineral",
+        "energy",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f6e2935844cbf73b0060a2895ae717d9",
+      "title": "石家庄市援疆工作前方指挥部举办库尔勒（天津）招商对接会",
+      "summary": "3日，由石家庄市援疆工作前方指挥部组织的库尔勒（天津）招商对接会在天津科技大学学术报告厅举办。本次活动聚焦化工新材料、食品精深加工等重点产业，全面推介库尔勒产业基础、资源要素、人才政策等优势，与天津市高校、重点企业代表开展精准对接洽谈。 对接会上，石家庄市援疆工作前方指挥部有关负责同志表示，诚挚邀请天津市企业家赴库尔勒考察调研、深化合作、投资兴业，库尔勒市委、市政府将全程做好天津市企业家赴库尔勒考…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/6aca9703d069473da93e50bea1226a80.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-07T04:59:12.943428+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "mineral",
         "agriculture"
       ],
       "content_type": "news",
