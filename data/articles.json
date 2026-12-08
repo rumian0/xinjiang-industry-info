@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:28:53.433304+00:00",
-  "count": 427,
+  "generated_at": "2026-12-08T08:59:21.410040+00:00",
+  "count": 432,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8115,6 +8115,103 @@
       "region_group": "beijiang",
       "region": "tulufan",
       "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3143e2e59931186015d356389c07fdc2",
+      "title": "“创业村”里的创业记 - 农业农村动态",
+      "summary": "一张泛黄的贷款收据，一片破“碱”新生的田野，一条从珠葱到葱酥的生产线。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/f6c9457ad04e4557a3f1bb1ca3e7f988.shtml",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "collected_at": "2026-12-08T08:52:44.732070+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0d09b19deede45521bf96aa2eaac3cef",
+      "title": "南果北种+新品引种新疆“大果盘”品种上新啦 - 农业农村动态",
+      "summary": "“吐鲁番的葡萄哈密的瓜，库尔勒的香梨人人夸，叶城的石榴顶呱呱……”这首顺口溜，描述的是新疆果品的“老面孔”。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/ea8757e0f80f492a90fa884e1b2f9e12.shtml",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "collected_at": "2026-12-08T08:52:46.766270+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "30d3d5c97ec10cef32b61f7a08eccd4d",
+      "title": "贾林·努尔哈米提在霍城县、巩留县调研",
+      "summary": "12月5日至6日，伊犁州党委副书记、州长贾林·努尔哈米提在霍城县、巩留县实地调研重大基础设施项目、工业经济、农牧业产业化发展等工作。他强调，要完整准确全面贯彻新发展理念和新时代党的治疆方略，统筹发展和安全，立足区位优势和资源禀赋，明晰发展路径，加压攻坚、实干奋进，全力推动经济稳中向好、提质增效，高质量完成全年目标任务。 在 S28线伊宁新机场高速公路项目、新疆伊宁至阿克苏铁路SPJ1标项目、华能伊…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "伊犁哈萨克自治州-政务动态",
+      "source_url": "https://www.xjyl.gov.cn/xjylz/c112425/202612/a9bdfff6f23c4f9187c84230cdb6e4d0.shtml",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "collected_at": "2026-12-08T08:53:51.001301+00:00",
+      "region_group": "nanjiang",
+      "region": "akoutai",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0d53b14780d04ef88cca12a22aa09268",
+      "title": "贾林·努尔哈米提在新源县调研",
+      "summary": "12月3日，伊犁州党委副书记、州长贾林·努尔哈米提在新源县调研。他强调，要完整准确全面贯彻新发展理念和新时代党的治疆方略，按照自治区、自治州党委的工作部署，坚定信心、深挖潜能，加快培育壮大特色优势产业，全力打好全年“收官战”。 贾林 ·努尔哈米提先后走进新疆伊犁钢铁有限责任公司、新疆驰兴环保科技有限公司、新疆美盛矿业有限公司，实地察看生产运营、工艺优化与市场开拓等情况，面对面倾听企业诉求，现场协调…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "伊犁哈萨克自治州-政务动态",
+      "source_url": "https://www.xjyl.gov.cn/xjylz/c112425/202612/1f6f40d6ec254c34a611e6721fb417c7.shtml",
+      "published_at": "2026-12-05T00:00:00+08:00",
+      "collected_at": "2026-12-08T08:53:53.032100+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "enterprise",
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6ea86c4b6801ec0c80d3937e00cb31de",
+      "title": "自治区检查组来巴州抽检冬季农作物种子生产经营企业",
+      "summary": "记者从巴州农业农村局获悉，近日，自治区种业发展中心检查组一行4人来巴州，开展为期一周的冬季农作物种子生产经营企业抽检工作，以企业资质核查、种子质量抽检为重点，筑牢制种质量安全防线。 检查组实地查看部分企业制种车间，重点检查企业资质、生产档案、种子标签等，对发现的问题当场纠正。扦样员在执法人员见证下，现场抽样、封样，在扦样单上签字盖章，对抽取的农作物种子样品，后期将进行室内检测净度、水分、发芽率、纯…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/4fbd1c75a09849a8a5e6abf47e8f4a87.shtml",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "collected_at": "2026-12-08T08:55:37.530088+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
         "agriculture"
       ],
       "content_type": "news",
