@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:59:21.410040+00:00",
-  "count": 432,
+  "generated_at": "2026-12-08T20:05:57.764795+00:00",
+  "count": 438,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8213,6 +8213,121 @@
       "industry_tags": [
         "enterprise",
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "cefedf2cc9c85b79c406742f280830ad",
+      "title": "新疆经济看点丨以产权流转激活乡村要素 新疆农交中心累计交易规模突破百亿元 - 农业农村动态",
+      "summary": "天山网 -新疆日报讯（记者石鑫报道）12月7日，新疆农村综合产权交易中心有限公司（以下简称“新疆农交中心”）传来喜讯：该中心全级次累计挂牌交易项目16388宗，交易规模达106.23亿元。这标志着自治区农村产权交易市场实现从“建起来”向“活起来”的跨越，为盘活农村沉睡资产、壮大农村集体经济、带动农民增收探索出可复制、可推广的实践路径。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/b07ba73e4fa74e6396b1c4d8dbc5d78a.shtml",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "collected_at": "2026-12-08T20:00:51.611916+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "71e92ec2aecf84b4ae3fa6b64c9c2181",
+      "title": "低空织就一张网 无人机当好城市“巡检员”",
+      "summary": "经开区网讯（文图/郭昌龙）无需多部门轮番出动，一架无人机就能同步承担多项巡检任务。近日，记者走进新疆软件园新疆丝路互连数字产业发展有限公司，在经开区“一网统飞”运营中心看到，大屏实时跳动着平台运行数据，各站点机巢内，无人机调试就绪，静待起飞指令。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/66cf353d3831446eabf1d8cf86fb7cb3.shtml",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-08T20:00:54.529202+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "644daa84e934762154ca548213291538",
+      "title": "纵深推进 “五拆”专项整治 依法拆除楼顶违建守牢群众头顶安全",
+      "summary": "经开区网讯（文图/郭昌龙）纵深推进“五拆”专项整治，靶向清除隐蔽性违建隐患。连日来，乌鲁木齐经济技术开发区（头屯河区）坚持拆违治乱、守牢安全底线，紧盯楼顶私搭乱建、侵占公共设施等风险点位，依法依规开展集中拆除，以刚性执法守护群众“头顶上的安全”。12月6日，记者跟随区城市管理局（行政执法局）执法人员来到西湖路某小区，对一处楼顶违法建设实施强制拆除，拆除面积约87平方米。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/0ee2beafc021416bb87c72d5d4c222d1.shtml",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-08T20:00:56.393926+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c5e0663fe14f20233783429704ce7b33",
+      "title": "机制重塑聚合力，经开区招商提质谱新篇",
+      "summary": "经开区网讯（文/李丽）数字是最直观的注脚，也是最有力的见证。今年以来，乌鲁木齐经济技术开发区（头屯河区）招商引资签约额221.82亿元，其中工业项目投资142.22亿元，占比64.1%。80.55%的产业投资项目紧扣区域“3+2”现代化产业体系，亿元以上签约项目29个，项目落地转化率达62%，同比提高近15个百分点。一组组向上攀升的数据背后，是经开区（头区）重塑招商机制，夯实产业底盘，赋能“工业倍…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/2cc084b9e48049efa3822dfd245f3b68.shtml",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-08T20:00:58.467986+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6ed8797554e2a707c17c3635f06e9766",
+      "title": "新疆再担保体系首次完成代偿补偿资金追偿返还 - 政务动态",
+      "summary": "本报乌鲁木齐 12月7日讯 石榴云/新疆日报记者冉虎报道：近日，新疆再担保（集团）有限公司收到新疆维吾尔自治区融资担保有限责任公司追偿返还的一笔代偿补偿资金。依照有关政策规定，新疆再担保（集团）有限公司第一时间向国家融资担保基金全额返还了该代偿补偿资金。这是新疆再担保体系追偿返还工作首次实现落地，“代偿—补偿—追偿—返还”闭环管理取得实质进展。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/c099ab0fe293448684065d7dfc05750f.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-08T20:02:41.789080+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3bb6888a4a889f052f82ecf086966a19",
+      "title": "陈小江在乌鲁木齐调研产业发展和项目建设等工作 以更大力度更实举措挖潜力强动力激活力 确保完成全年经济社会发展主要目标任务 王琳参加调研 - 政务动态",
+      "summary": "12月7日，自治区党委书记陈小江在乌鲁木齐调研重点产业发展、项目建设、安全生产等工作。这是陈小江在铁建重工新疆有限公司，了解装备研发和生产情况，察看采棉机生产车间。□石榴云/新疆日报记者 崔志坚摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/1b0363e9d2764934991d128ec4accdb7.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-08T20:02:45.765638+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
