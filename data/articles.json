@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T08:24:08.780053+00:00",
-  "count": 441,
+  "generated_at": "2026-12-09T23:09:06.090671+00:00",
+  "count": 447,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8386,6 +8386,123 @@
       "region": "wulumuqi",
       "industry_tags": [
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6e7211d7d568e4f1a43e6c2b12db918e",
+      "title": "以训赋能强基础 协同发力提质量—自治区发展改革委召开建筑业在建项目监测管理平台业务培训会",
+      "summary": "为落实《 自治区建筑业经济运行监测工作实施方案 》部署要求，规范建筑业项目信息录入、产值填报等工作，精准掌握项目投资和建设运行情况，充分挖掘企业投资潜力， 12 月 8 日，自治区发展改革委会同自治区住建厅、工信厅、统计局联合举办自治区建筑业在建项目监测管理平台业务培训会。 自治区住建厅、工信厅、统计局相关领导，自治区发改委相关业务处室， 各地（州、市）、县（区、市）发改、住建、工信部门业务骨干及…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区发展和改革委员会-能源信息",
+      "source_url": "https://xjdrc.xinjiang.gov.cn/xjfgw/c108386/202612/9ef78f4dd4ed4ac39ab6ad2f61696000.shtml",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "collected_at": "2026-12-09T23:03:02.787283+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "893ec1899474b9f8314646270bbe7096",
+      "title": "郑苗苗：小巷四盏灯 照亮万家同心路",
+      "summary": "经开区网讯（文图/赵悦丹） 一条小巷，连着万家灯火；一句嘱托，系着百姓民心；一声书记，担起治理责任。在乌鲁木齐经济技术开发区（头屯河区）王家沟街道百园社区的街巷间，居民们口中亲切的 “小巷总理”，正是社区党总支书记郑苗苗。没有轰轰烈烈的事迹，她日复一日穿梭在楼栋院落，调解邻里纠纷、抓实民生实事，把一件件小事办到群众的心坎上。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/488d0f0d113741eba4637b8bab32665c.shtml",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-09T23:04:18.069632+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3be20ec05ef119e774cea3e44d5044d0",
+      "title": "骄阳看雪 活力经开 第二十四届丝绸之路冰雪风情节经开区分会场启幕",
+      "summary": "经开区网讯（文图/马晨曦） 12 月 6 日，以“骄阳看雪乌鲁木齐”为主题的第二十四届丝绸之路冰雪风情节乌鲁木齐经济技术开发区（头屯河区）分会场——“活力经开・冰雪乐游集”主题活动，在砂之船（乌鲁木齐）奥莱燃情启幕。活动创新打造“冰雪 + ”多元融合新模式，为广大市民和游客奉上一场沉浸式冰雪文旅盛宴。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/ec539306bae44373b1d8a466f2330dea.shtml",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-09T23:04:21.979458+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6db2e6b8ea7c4c4f1d3ffc15c09397f4",
+      "title": "单位轮值当“管家” 社区治理添动力",
+      "summary": "石榴云 / 新疆日报讯（记者郭宏磊） 11 月 25 日一大早，国网新疆电力有限公司乌鲁木齐供电公司市北供电分公司（以下简称“市北供电分公司”）的工作人员王润泽和汝冬，又跟着乌鲁木齐经济技术开发区（头屯河区）中亚南路街道海滨社区党委副书记昌诗雨，到辖区高龄老人家中检查用电安全。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/c36d6c38326c4490a4a27eda6b3969eb.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-09T23:04:23.985523+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "energy"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fcd58e2c623b65f239146a3f4edcb02f",
+      "title": "以产权流转激活乡村要素 新疆农交中心累计交易规模突破百亿元 - 政务动态",
+      "summary": "本报乌鲁木齐 12月8日讯 石榴云/新疆日报记者石鑫报道：12月7日，新疆农村综合产权交易中心有限公司（以下简称“新疆农交中心”）传来喜讯：该中心全级次累计挂牌交易项目16388宗，交易规模达106.23亿元。这标志着自治区农村产权交易市场实现从“建起来”向“活起来”的跨越，为盘活农村沉睡资产、壮大农村集体经济、带动农民增收探索出可复制、可推广的实践路径。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/bc16fa1e15af43808b93ae5e260633a9.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-09T23:06:03.331518+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7ce7647232f612f51ddb770c75d4a852",
+      "title": "风雪来袭 服务升温——我区各地多措并举保供暖保安全保出行 - 政务动态",
+      "summary": "近期，乌鲁木齐市、伊犁哈萨克自治州、昌吉回族自治州、塔城地区等地先后出现降雪降温天气。各地公路、公安、热力、电力、农业畜牧等部门快速响应、积极应对，全力保障各族群众生产生活平稳有序。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/f48d0a3ad53b4f2f8e2a39325373cd53.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-09T23:06:05.296277+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "transport_logistics",
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
