@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T20:05:57.764795+00:00",
-  "count": 438,
+  "generated_at": "2026-12-09T08:24:08.780053+00:00",
+  "count": 441,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8324,6 +8324,64 @@
       "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/1b0363e9d2764934991d128ec4accdb7.shtml",
       "published_at": "2026-12-03T00:00:00+08:00",
       "collected_at": "2026-12-08T20:02:45.765638+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c68148321735d9c5288a55b38f3907e3",
+      "title": "关于2026年喀什地区农产品精深加工设备投资拟奖补项目名单的公示 - 通知公告",
+      "summary": "根据自治区农业农村厅、财政厅联合印发的《贯彻落实〈支持农产品加工业高质量发展若干政策措施〉的实施方案》（新农产〔2026〕62号）文件中“（一）农产品精深加工设备投资奖补”有关规定，地区农业农村局组织开展了辖区内经营主体的申报工作。 经对县级初审的经营主体提交材料的完整性、合规性、真实性进行复核，确定了2026年喀什地区第二批符合奖励条件的经营主体拟奖励名单。为充分保障公众知情权、监督权，现将拟奖…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/d8f7d4412df244a38a2cf29ac9dd6559.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-09T08:19:28.421498+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f7e7b20b2cc8beb0c628c3fb1b1343bf",
+      "title": "新疆经济看点丨“天山号”全货机累计执飞破千架次 带动贸易额超42亿元",
+      "summary": "天山网 -新疆日报讯（记者石鑫报道）12月6日，一架“天山号”全货机从乌鲁木齐天山国际机场起飞，飞往乌兹别克斯坦塔什干。至此，新疆商物航空发展有限公司运营的“天山号”全货机累计执飞达到1015架次，航线网络覆盖欧洲、中亚、中东主要枢纽城市，为新疆打造对外开放“空中丝路”搭建起高效航空物流通道，标志着新疆自主培育的全货机品牌在服务向西开放、共建“一带一路”上迈出坚实一步。 新疆商物航空发展有限公司物…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106217/202612/c118efbfcaab4914b58cca44a326811b.shtml",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "collected_at": "2026-12-09T08:20:46.863269+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0513374759996b94bbb094a1004c04f7",
+      "title": "陈小江在乌鲁木齐调研产业发展和项目建设等工作",
+      "summary": "以更大力度更实举措挖潜力强动力激活力 确保完成全年经济社会发展主要目标任务 王琳参加调研 12月7日，自治区党委书记陈小江在新疆银朵兰药业股份有限公司，听取生物医药产业发展工作介绍，详细了解药品研发和技术创新成效，察看智能化生产情况。石榴云/新疆日报记者崔志坚摄 石榴云 /新疆日报讯（记者王兴瑞刘毅报道）12月7日，自治区党委书记陈小江在乌鲁木齐调研重点产业发展、项目建设、安全生产等工作。他强调，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106217/202612/6ba2ef1370eb4a6999ca5caa5354ec59.shtml",
+      "published_at": "2026-12-07T00:00:00+08:00",
+      "collected_at": "2026-12-09T08:20:48.847384+00:00",
       "region_group": "beijiang",
       "region": "wulumuqi",
       "industry_tags": [
