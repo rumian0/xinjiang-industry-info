@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:09:28.316303+00:00",
-  "count": 454,
+  "generated_at": "2026-12-11T12:42:11.869136+00:00",
+  "count": 466,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8635,6 +8635,238 @@
       "collected_at": "2026-12-10T11:53:38.049853+00:00",
       "region_group": "nanjiang",
       "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "05329dbc682958e296fc3f6744fc2368",
+      "title": "姚海波：“小巷四式”聚力，守护家门口的幸福",
+      "summary": "经开区网讯（文图/赵悦丹） 乌鲁木齐经济技术开发区（头屯河区）嵩山街街道融南社区位于兵地融合区，辖区常住人口 1.8 万人，聚居着地方居民与兵团第十二师职工。独特的区位形成“一个院子、两家人”的共居格局，过去受管辖边界制约，群众办事常常跨区域来回跑，兵地服务衔接不畅成为民生堵点。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/ec2535fa03aa43c092e2593f3c3a8e35.shtml",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T12:35:34.204016+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "32f713cbf58ad1e777ec3967e1adf3b8",
+      "title": "商圈“暖意”正浓，经开区商业综合体燃动冬季消费热潮",
+      "summary": "经开区网讯（文图/李丽） 随着气温持续走低，乌鲁木齐经济技术开发区（头屯河区）各大商业综合体抢抓冬季消费契机，陆续推出系列暖冬主题促消费活动，带动消费市场持续升温。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/d2d64cf4ab93491b988fd95095cc930c.shtml",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T12:35:35.787606+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "eef9a9d8eb92385ecae0e947c0929aeb",
+      "title": "揪出“楼顶违建”，经开区快速拆除消除隐患",
+      "summary": "经开区网讯（文图/陈龙） 近日，乌鲁木齐经济技术开发区（头屯河区）城市管理局执法大队在常态化巡查中，精准排查发现厦门路 52 号银利新盛小区 1 号楼楼顶一处正在私自加建的违法建筑。执法人员第一时间赶赴现场核查取证、依法处置，目前该违建已全部拆除完毕，一处潜藏在居民头顶的安全隐患被彻底清除。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/398234379ccb4c63bed444615e820d7c.shtml",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T12:35:37.785330+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dec81b710c8a5003e446042dc932e05c",
+      "title": "支点之上看伊犁——副中心城市建设激活河谷发展",
+      "summary": "12月10日，自治区人民政府新闻办公室“开局起步‘十五五’”系列主题新闻发布会第16场举行，聚焦加快伊宁市全疆副中心城市建设、纵深推进伊犁高质量发展。发布会上，伊犁哈萨克自治州（以下简称“伊犁州”）亮出三组亮眼数据：2025年接待国内游客突破9200万人次；外贸进出口总额完成1385亿元，连续五年稳居全疆首位；粮食总产量连续10年领跑全疆。 从 “十四五”积淀到“十五五”展望，伊犁州党委常委、常务…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "伊犁哈萨克自治州-政务动态",
+      "source_url": "https://www.xjyl.gov.cn/xjylz/c112425/202612/56b5a2ef57d3479b895ddf4ffba1136b.shtml",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:36:32.199936+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "69a32ff7d8603464a9abce28c4309729",
+      "title": "习近平将赴美国出席二十国集团领导人峰会 - 中央要闻",
+      "summary": "新华社北京 12月11日电 外交部发言人12月11日宣布：应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/d7299345fb2c4389a0573d7c95ee03ad.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:37:15.229159+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7bf4088947e36729aefd25be82053549",
+      "title": "“入世”25年，中国经济总量增长11倍多，服务贸易增长13倍多 - 中央要闻",
+      "summary": "“入世”25年，中国经济总量增长11倍多，服务贸易增长13倍多",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/d7ab9c6d769e48dfb3362266d701912b.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:37:26.909626+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "88538150cb412f85a1e34338b9af7b04",
+      "title": "兴边富民——喀喇昆仑公路建设60年特别报道之二 - 县市信息",
+      "summary": "“送到了，来村邮站取吧。”12月9日中午，投递员阿布都热依木·伯斯坦刚把快递送到塔什库尔干塔吉克自治县达布达尔乡红其拉甫村邮站，就接到村民的电话，询问自己网购的羽绒服是否已经送达。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/985e123574724049becc4145a62446f0.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:37:38.442114+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b1a78068b7120961db665f4041f0006c",
+      "title": "中亚跨境人才服务有了“常设窗口” - 政务动态",
+      "summary": "今后，中国企业到中亚发展，招聘、培训、合规咨询等方面不必再 “一次一议”，中亚企业对接中国人才资源，也有了常设平台。近日，第二届“丝路智汇·共创繁荣”国际人力资源服务合作交流会在乌兹别克斯坦塔什干举行，中乌（塔什干）国际人力资源服务产业园正式揭牌，海外人力资本综合服务平台同步上线。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/03e7c405465d49358b912013efe011aa.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:37:51.527214+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a3f5f0706dea57cd01d2353bcbdeb058",
+      "title": "竞逐新质生产力 看园区如何发力 - 政务动态",
+      "summary": "12月7日，冬日的乌鲁木齐银装素裹，高新技术产业开发区（新市区）研发基地和工业厂房内热气腾腾。算力基地内，一排排服务器机柜高速运转，稳定为各类应用提供算力保障；首条具身智能机器人整机组装生产线正加紧建设，填补新疆在这一领域的产业空白。天山南北，一场以科技创新推动新质生产力发展的产业变革在园区持续深化。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/403d8c2f8e2e4bdb8324bc4df5f6d675.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:37:55.938218+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "230d622f087a8a6bf8f8741a77c096e1",
+      "title": "托克逊县举办2026年科技兴农项目食用菌技术培训班",
+      "summary": "12月8日，托克逊县2026年科技兴农项目食用菌技术培训班在新疆九牧林生物科技有限公司开班，来自该县的种植户、产业带头人及合作社骨干等50人参加培训。 培训现场。 本次培训为期五天，课程设置精准对接生产实际，围绕食用菌原料收储、数字赋能、品牌培育等内容展开，理论与实践各占一半，涵盖出菇生理基础、环境调控、污染防控、精细化操作及采后保鲜等核心环节，确保学员听得懂、学得会、用得上。培训结束后，将从学员…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/85b17712e02c4abe964222cb105b6566.shtml",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:38:52.953184+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0d62bd58054ea24183bc561466d9395c",
+      "title": "吐鲁番执法支队开展为期一周的24小时联合执法专项行动",
+      "summary": "吐鲁番市融媒体中心讯（通讯员 木扎帕尔 ·阿迪力）近日，自治区交通运输综合行政执法局吐鲁番执法支队（以下简称吐鲁番执法支队）联合高昌区交警大队、交通运输局及交投集团吐鲁番分公司，在大河沿匝道收费站开展为期一周的24小时联合执法专项行动，重点整治超限超载、非法营运、违法运输等行为，规范道路运输秩序，保障群众安全便捷出行。 本次行动坚持 “路面严查、综合施治”，把治超与运政监管一体推进。一方面，紧盯高…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106221/202612/024047d3ea3843bea6edefdc5a7cefa5.shtml",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:39:17.702283+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e863a41bcac54ed0302f37fb77b34878",
+      "title": "年产量3.46万吨、加工能力12.32万吨 连木沁镇葡萄干产业“链”上增效",
+      "summary": "吐鲁番市融媒体中心讯（记者 加帕尔 张明先） 12月7日，记者走进鄯善县连木沁镇吐鲁番大美果业有限公司加工车间看到，20多名工人在各自岗位紧张有序地忙碌着。经过打耙、色选、分级、清洗、烘干、精选、分装等十余道工序后，一颗颗色泽均匀的葡萄干被分装打包，准备发往国内外市场。 “公司以葡萄干加工销售为主，主要加工无核白、红香妃、绿香妃、无核紫等10多个品种的葡萄干，年加工量在3000吨左右，销售额达到2…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/7a2ffb74e5bd4f18a2468158ac3f3205.shtml",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "collected_at": "2026-12-11T12:39:23.143658+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
       "industry_tags": [
         "enterprise",
         "agriculture"
