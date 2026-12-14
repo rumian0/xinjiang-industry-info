@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:34:19.685117+00:00",
-  "count": 466,
+  "generated_at": "2026-12-14T11:25:09.958987+00:00",
+  "count": 481,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -8869,6 +8869,295 @@
       "region": "tulufan",
       "industry_tags": [
         "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "08e5348f0c53bad0e3ebaeebef565e4f",
+      "title": "关于征集自治区工业领域人工智能应用典型案例和需求清单的通知",
+      "summary": "各地、州、市工业和信息化局，各有关单位、企业： 为深入贯彻国家和自治区关于大力实施“人工智能+”行动的决策部署，落实《“人工智能+制造”专项行动实施意见》《自治区“人工智能+制造”专项行动方案（2026-2028年）》等文件要求，全面摸清自治区工业领域人工智能应用基础和实际需求，现面向全区开展工业领域人工智能应用典型案例和需求清单征集工作。有关事项通知如下： 一、征集方向 （一）行业大模型。指基于…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅-通知公告",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202612/d3b1d011533d455583bc6cef3d396182.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:17:46.281928+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6a7d87e7257a90114478d73f1ad2746a",
+      "title": "新疆“好吃的”怎么走向全国大市场 - 农业农村动态",
+      "summary": "12月7日，以“新疆是个好地方品味新疆好产品”为主题的新疆名优特农产品上海交易会圆满落幕。为期4天的交易会上，近千种优质农牧产品以“品味新疆”整体形象“出街”，为上海乃至华东地区带来了色香味俱全的新疆农牧优品。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/a427a97021af4658b5995582d900d246.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:19:03.074468+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2bf9781e7ee7805d94fb60ae46650ca6",
+      "title": "充电桩有了，便民座椅安上了！居民直呼“更舒心了”",
+      "summary": "经开区网讯（ 文 图/马晨曦 ） 细微之处见初心，民生实事惠万家。 2026 年以来，乌鲁木齐经济技术开发区（头屯河区）城市管理局紧跟群众日常生产生活中的实际需求，留心群众关心的民生细节，从优化出行环境、完善便民设施、疏通治理赌点等方面精准发力，稳步推进城市基础设施提质升级，以一系列务实举措持续优化生活环境、提升城市精细化治理水平。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/fbe121e1f67445569c0615c5484f6d7e.shtml",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-14T11:19:07.999640+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "41aa3fcb556a28942d37262218e3cdd0",
+      "title": "钢建协同筑链条 精准对接促共赢 经开区举行钢铁及建材产业供需对接专项推介会",
+      "summary": "经开区网讯（ 文 /董雪图/陈龙 ） 12月11日，乌鲁木齐经济技术开发区（头屯河区）“钢建协同筑链共赢”钢铁及建材产业供需对接专项推介会在建投大厦举行。本次活动由区工信局主办，生产企业、需求企业、贸易物流企业、金融机构代表近百人参会，为产业链上下游搭建面对面、点对点的精准交流对接平台。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/f7f33f8ec4f644cf9bfc19cfd41e190a.shtml",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-14T11:19:10.062645+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4f9e0790f3f6ca3b7ce6bfe0d601d9c1",
+      "title": "精准赋能助企出海 政企同心拓新路",
+      "summary": "经开区网讯（ 文 图/李丽 ） 12月7日，乌鲁木齐经济技术开发区（头屯河区）王家沟街道举办“同心谋发展出海启新程”外贸企业专题沙龙，搭建政企面对面沟通桥梁，精准对接企业发展诉求，引导辖区企业抢抓中国（新疆）自由贸易试验区政策红利，拓宽国际市场渠道。辖区外贸、商贸及实体经济企业代表齐聚一堂，共话外贸发展新机遇。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/5c167b82659a4b7ebd9bef23155ece29.shtml",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-14T11:19:11.870739+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e6a0e22b9d66296585152eaca293cdd9",
+      "title": "志愿微光暖旅途！便民服务集市走进乌鲁木齐站",
+      "summary": "经开区网讯（文图/蔡嘉敏） 为持续深化志愿服务体系建设，推动便民惠民服务下沉交通枢纽、直达群众身边，近日，由乌鲁木齐市委社会工作部、经开区（头屯河区）委社会工作部共同主办的 “齐聚志愿微光共筑美好家园”主题志愿服务活动，在乌鲁木齐站二楼候车厅温情启幕。活动融合文艺展演与志愿服务集市，把暖心帮扶、文化浸润、安全科普送到往来旅客身边，让交通窗口充盈文明温度。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/a7359bca91774e58aa6cf648d6392992.shtml",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-14T11:19:16.683188+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "417969d521ec01e3756ff0ed985416d2",
+      "title": "情暖冬日 致敬环卫｜奎屯市领导慰问一线环卫工人",
+      "summary": "奎屯融媒讯（记者 周映彤 魏嘉慧） 寒冬送暖，情系一线。 12月11日，奎屯市委书记、 奎屯 —独山子经济技术开发区 党工委书记皮履屏来到奎屯市环境卫生服务中心，慰问坚守岗位的环卫工人，与环卫干部职工代表座谈交流，向不畏严寒、默默奉献的环卫工作者致以诚挚问候和崇高敬意，并送上暖心慰问品，感谢大家为守护城市洁净、提升城市品质、擦亮文明城市底色付出的辛勤努力。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "奎屯-独山子经济技术开发区",
+      "source_url": "http://kdjkq.xinjiang.gov.cn/ktdsz/kfq/202612/4f1eb5722cfb4fb2b4ef9218327ce803.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:19:35.359224+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "52c6649de17a186d815ec46d0ee9c4ac",
+      "title": "习近平会见德国总理默茨 - 中央要闻",
+      "summary": "当地时间 12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。新华社记者 谢环驰摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/f9457a2a234b47f2bf2ffb3e324526f9.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:20:40.292179+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "df7b56ae224c490468539af02d9fb198",
+      "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会 - 中央要闻",
+      "summary": "当地时间 12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。新华社记者 谢环驰摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/f1ab205b00bf4a129281a9e14abac04c.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:20:52.816560+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "01c3a69535cd4aafae0fef5e53865fd8",
+      "title": "从“机遇清单”看“确定性红利”——中国经济的机遇与贡献 - 中央要闻",
+      "summary": "2026年的世界经济，可谓在逆风中前行——经济格局深刻调整，复苏不确定性明显上升。百年变局下，作为国际经济合作主要论坛，二十国集团应当推动各方重回团结协作的正轨，为共促经济发展发挥更大作用。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/7ee9b1ca54b1430e97370ca2e0472ea1.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:20:56.422622+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3bd3872dcc453fa232682f3a50f9696c",
+      "title": "开放纽带——喀喇昆仑公路建设60年特别报道之三 - 县市信息",
+      "summary": "12月1日，中国—巴基斯坦边境口岸农副产品快速通关“绿色通道”正式开通，9项通关便利化措施落地红其拉甫口岸。满载中国新疆核桃和巴基斯坦松子的货车，在口岸有序出入境，通关时长较过去压缩30%左右。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/2782d647b9ec42de8c06681ea7de86c4.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:21:05.053208+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7f31584873526d02978494eefc392058",
+      "title": "艾尔肯·吐尼亚孜在吐鲁番市调研时强调 坚定信心 全力以赴打好“收官战” - 政务动态",
+      "summary": "本报吐鲁番 12月13日讯 石榴云/新疆日报记者李杨报道：13日，自治区党委副书记、自治区主席艾尔肯·吐尼亚孜来到吐鲁番市高昌区，实地调研特色产业、促进就业、社会稳定等工作。他强调，要深入贯彻落实党的二十届五中全会精神和中央经济工作会议精神，按照自治区党委部署要求，坚持稳中求进工作总基调，坚定信心、奋发进取，扎实做好岁末年初各项工作，全力以赴打好“收官战”。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/f16e11f238184591a792d65963d5e2fd.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:21:19.500903+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6026c6d23ded1f3567205f9dd6f37135",
+      "title": "巴州首发“丝路粤新号”五省（市）联游特色旅游专列",
+      "summary": "12日，以“丝路山水·壮美巴州”为主题的新疆首列“丝路粤新号”五省（市）联游特色旅游专列，从库尔勒火车站驶出，300余名游客开启16天跨省畅游之旅。此次专属旅游专列的成功开行，不仅是巴州深化跨区域文旅合作、创新文旅产品供给的突破性举措，更是国资国企深耕文旅主业、惠民利民、赋能产业升级的生动实践。 巴州文旅集团党委书记、董事长朱玉梅介绍，专列从库尔勒始发，一路串联重庆、广州、桂林、张家界、兰州等知名…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/b2d7a735e6464591bf2e99d5a017af42.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:21:42.381956+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f31820d78b57dd0b6b16e189418bb688",
+      "title": "习近平会见德国总理默茨",
+      "summary": "当地时间 12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。新华社记者谢环驰摄 新华社美国迈阿密12月13日电（记者孙浩吴晓凌）当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。 习近平指出，中德建交以来，两国关系发展成就显著。中德友谊根植于人民友好，务实合作源于彼此需要。明年中德将迎来建交55周年，双方要坚守建交初心，坚持伙伴定位、…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106218/202612/8fc3b10359a84bdcbc6d546ae3cc67d6.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:21:52.040862+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1b3a51b7e4b165929265a425b9ccda78",
+      "title": "吐鲁番推广“智慧农机”提升农业质效",
+      "summary": "吐鲁番市融媒体中心讯（通讯员 凌善征）今年以来，吐鲁番市把智能农机作为推进农业机械化转型升级的重要抓手，聚焦北斗导航播种、设施农业智能管控、农用无人机植保等重点环节，加快 “智慧农机”推广应用，实现农业生产效率和规范化管理水平的同步提升。 北斗导航引领大田播种提质增效。在托克逊县库米什镇，北斗无人驾驶机播技术全面推广， 6.7万亩棉花播种全程驶入“智慧轨道”。播种过程中，地膜覆盖、滴灌带铺设、精量…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/ad66258d89cf4926a75214b0d461d549.shtml",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "collected_at": "2026-12-14T11:22:03.285511+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
         "agriculture"
       ],
       "content_type": "news",
