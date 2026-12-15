@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:34:34.727236+00:00",
-  "count": 484,
+  "generated_at": "2026-12-15T17:26:39.406729+00:00",
+  "count": 490,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9217,6 +9217,121 @@
       "industry_tags": [
         "enterprise",
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3dd0706f910390e621dc583256868a34",
+      "title": "多重补贴叠加惠民！经开区（头区）岁末消费市场暖意十足",
+      "summary": "经开区网讯（文图/郭昌龙）岁末年终，消费热潮持续升温。为进一步释放消费活力、惠及民生，乌鲁木齐经济技术开发区（头屯河区）重磅开启“齐薅羊毛购享生活”岁末促消费活动。辖区政企联动推出家电、3C数码、百货零售叠加补贴福利，实打实的优惠政策，让市民畅享年末消费红利，城市消费市场暖意涌动、活力满满。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/b7064cd4816f4ad58a29b1f39d1b49e9.shtml",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-15T17:21:35.824971+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a0992272f6dbfe11b781bbc901229a26",
+      "title": "逐风奔跑 热血开赛！2026乌鲁木齐腰旗橄榄球公开赛在经开区燃情启幕",
+      "summary": "经开区网讯（文图/马晨曦）近日，2026乌鲁木齐腰旗橄榄球公开赛在乌鲁木齐经济技术开发区（头屯河区）砂之船（乌鲁木齐）奥莱开赛。为期两天的赛事汇聚全市24支代表队、150余名运动员同台比拼，以新潮运动点燃冬日全民健身热情，为经开区（头区）文体旅融合发展再添新活力。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/b06c692653c440a286cda980ef526307.shtml",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-15T17:21:37.805609+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "20ca7035480f4454fe8875d22ff80451",
+      "title": "经开区：道路“换新颜” 幸福“再升级”",
+      "summary": "经开区网讯（文/李丽图/郭昌龙）近日，乌鲁木齐经济技术开发区（头屯河区）黄山街（月湖路-卫星路）提升改造工程和北站一路（丰和街-北站东路）提升改造工程顺利竣工并通车。两条道路完成提质升级，辖区路网通行效能持续提升，群众出行条件得到进一步改善。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/16e185db76384f6bbeed4fc57b250524.shtml",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-15T17:21:39.752838+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "aded28cca4f7e9ee9b6ac937cb75e45c",
+      "title": "国家统计局：11月份经济运行总体平稳 向新向优态势明显 - 中央要闻",
+      "summary": "11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，动能向新、结构向优态势明显。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/aa5387bafc3e46ca90ae86fdf749fa4a.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-15T17:23:02.016469+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "158b2753c2ec5dda27ab90085b4108e7",
+      "title": "商务部解读中方与贸发会议联合发布G20相关报告 - 中央要闻",
+      "summary": "新华社美国迈阿密 12月14日电（记者 刘亚南 宿亮）中国商务部14日与联合国贸发会议在美国迈阿密举办专场发布活动，发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G20贸易投资成果：核心趋势分析》两份报告。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/0a6241ab21b7410c9cabcce68e3b0bf9.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-15T17:23:05.956894+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8dcf05d2fd056b93472642ea577c967e",
+      "title": "凝聚奋进共识 勇担发展使命——中央经济工作会议精神在巴州引发热烈反响",
+      "summary": "日前召开的中央经济工作会议，在巴州广大干部群众中引发热烈反响。大家纷纷表示，将立足巴州资源禀赋与产业基础，坚持稳中求进工作总基调，因地制宜培育新质生产力，优化产业布局，在推进现代化建设中展现巴州担当。 产业是高质量发展的根基。作为巴州工业经济主阵地，库尔勒经济技术开发区紧扣会议部署，锚定“炼化纺”一体化产业集群建设目标持续发力。“会议提出，要因地制宜发展新质生产力，加快建设现代化产业体系。”库尔勒…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/32cd20f440954ff0a52577914230fecf.shtml",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "collected_at": "2026-12-15T17:23:41.726726+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "development_zone",
+        "mineral"
       ],
       "content_type": "news",
       "status": "pending",
