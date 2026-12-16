@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:32:49.872983+00:00",
-  "count": 490,
+  "generated_at": "2026-12-16T10:34:11.889390+00:00",
+  "count": 499,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9332,6 +9332,180 @@
       "industry_tags": [
         "development_zone",
         "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ebf0096dfbabc2e6568b328823b409e1",
+      "title": "新疆完成6534个村庄绿化美化建设，绿化覆盖率超25% - 农业农村动态",
+      "summary": "天山网 -新疆日报讯（记者曹华报道）12月15日，记者从自治区林业和草原局获悉：近年来，新疆积极实施乡村绿化美化建设，村庄绿化覆盖率不断提升。截至目前，全区已完成6534个村庄绿化美化建设，村庄绿化覆盖率超过25%。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/8c0717ba63ee4f7c90cb2381b57bfcf7.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T10:28:25.608052+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8186fb37e6559c934ede30f611a11fe6",
+      "title": "粮食稳产增产根本出路在科技 - 农业农村动态",
+      "summary": "“农业现代化的关键在科技进步和创新”“耕地就那么多，稳产增产根本出路在科技”“加快创新步伐，努力抢占世界农业科技竞争制高点”……",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/d5837055b69a4191a0e0589a7366a8f6.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T10:28:27.468678+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "67b06643d0826fe3545d807c451f080d",
+      "title": "2026年新疆粮食产量490.7亿斤 实现“九连增” - 农业农村动态",
+      "summary": "天山网 -新疆日报讯（记者高峰报道）12月15日，记者从国家统计局新疆调查总队获悉：经国家统计局核定数据显示，2026年新疆粮食总产量490.7亿斤，比上年增加4.3亿斤，增长0.9%。新疆粮食产量实现“九连增”。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/5c66cfde1bf447e0b98eab9ece9524cc.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T10:28:29.439674+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "549095571bf6025f54d30dc614517b6f",
+      "title": "以微光聚暖流 以志愿暖经开——经开区（头区）召开志愿服务工作协调机制2026年全体会议",
+      "summary": "经开区网讯（文/徐娜娜） 产业园区里的政策宣讲、楼栋邻里间的暖心帮扶、交通枢纽上的引导值守、矛盾一线的耐心调解 ……在乌鲁木齐经济技术开发区（头屯河区），一抹抹“志愿红”正跳出集中活动的时段局限，稳稳融入基层治理的日常肌理。12月15日，经开区（头区）召开志愿服务工作协调机制2026年全体会议。会议立足基层治理、民生服务与高质量发展大局，聚焦分散志愿力量统筹整合，让点点志愿微光，更精准、持续地照进…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/2d09354b3516409d9a37cf972ff35624.shtml",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-16T10:28:35.144309+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1636268cb2e2780023b318c8a7aa90f4",
+      "title": "头雁赴京取真经 对标提质强作风——经开区（头区）召开基层治理经验交流分享暨城市治理工作会议",
+      "summary": "经开区网讯（文/杜元元 图 /陈龙 ） 基层治理的成色，决定着城市发展的底色。 12 月 14 日，乌鲁木齐经济技术开发区（头屯河区）召开基层治理经验交流分享暨城市治理工作会议，系统复盘赴北京市石景山区、东城区考察学习成果，对照所学找差距、立足实际谋转化，推动先进经验从 “ 他山之石 ” 变为 “ 本土实践 ” 。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/1d9da0bed40a4b18908ac54cec57308c.shtml",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-16T10:28:37.185693+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "91dea3f445531484a90983375d3da801",
+      "title": "亮剑违建顽疾 归还公共空间——经开区（头区）开展小区违建专项整治",
+      "summary": "经开区网讯（文/董雪 图 /蔡嘉敏 ） 私搭违建看似方便一己之需，实则挤占公共空间、埋下安全 “暗雷”，是影响小区居住环境的顽疾。12月14日，乌鲁木齐经济技术开发区（头屯河区）城市管理局联合白鸟湖街道、金桥社区、辖区派出所、城服单位工作人员共20人，在金科维拉庄园一期打响违法建设专项整治攻坚战，对一处约300平方米违建依法拆除，把被侵占的公共空间归还全体居民。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/ae2bca82e95a43bf80b2b254fc440e54.shtml",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-16T10:28:39.193204+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4af52fb296f6e8c2d89b219ebd38df74",
+      "title": "昆仑健源发布糖肽新品 赋能特色农产品高值化转化",
+      "summary": "经开区网讯（文/李丽 图 /郭昌龙 ） 12月14日，位于乌鲁木齐经济技术开发区（头屯河区）的昆仑健源（新疆）生物科技有限责任公司（以下简称“昆仑健源”）举行新品发布会，集中推出10款以新疆特色生物糖肽为核心的健康新品。新品融合中医九种体质辨识与现代低温酶解工艺，以小分子糖肽为核心，打造“辨体调养、一人一方”的精准康养方案，为推动新疆生物制造产业发展、促进新疆特色农产品高附加值转化注入新动能。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/9a40291ab9d043e680a1fb990d0e5d03.shtml",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-16T10:28:41.190603+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "72b116908a203a0a7fa6339d7397fb87",
+      "title": "喀什地区关于2027年1月29日前完成禁用及假劣农药兽药清缴专项整治行动的公告 - 通知公告",
+      "summary": "为深入推进农兽药生产、经营、使用全链条综合整治，依法严厉打击违法生产、经营、使用禁用农药兽药行为，守住农产品质量安全和农业生态安全底线。依据《中华人民共和国食品安全法》《中华人民共和国农产品质量安全法》《中华人民共和国行政处罚法》《农药管理条例》《兽药管理条例》以及农业农村部第736号、第868号、第1039号、第250号公告等规定，现就喀什地区禁用及假劣农药兽药清缴回收有关事项公告如下：",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/3c0fe2a6b80c4da49dc280755fd99ae7.shtml",
+      "published_at": "2027-01-29T00:00:00+08:00",
+      "collected_at": "2026-12-16T10:30:02.288760+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "13f3622de215eea4c441d6efa0c095cf",
+      "title": "喀什地区农业农村局关于2026年农产品质量安全相关信息的公示 - 通知公告",
+      "summary": "2026年，喀什地区农业农村局下属检测机构共抽检食用农产品涉及4大类94个品种1552批次样品，检测参数147项，总体监测合格率99.3%。其中：例行监测749批次，合格率99.2%；监督抽查803批次，合格率99.4%。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/45ae763b91114f13a0698db0c036ec95.shtml",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "collected_at": "2026-12-16T10:30:08.692406+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
