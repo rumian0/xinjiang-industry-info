@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:34:11.889390+00:00",
-  "count": 499,
+  "generated_at": "2026-12-16T18:44:59.755949+00:00",
+  "count": 503,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9506,6 +9506,82 @@
       "region": "kashen",
       "industry_tags": [
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6bec296be8089af0b86208da0b9510f6",
+      "title": "新疆中医药学院（筹）招标代理机构选聘拟考察机构名单公示 - 通知公告",
+      "summary": "根据《新疆中医药学院（筹）公开选聘招标代理机构公告》和《新疆中医药学院（筹）招标代理机构选聘工作方案》，我校于2026年12月7日至12月9日受理招标代理机构报名，共39家机构报名。经工作小组初审、监督组复核，30家机构通过资格审查。按照公告第五条第（一）项规定，在资格审查合格机构中，依据报名材料载明的机构实力、人员配备及区内高校、医疗、科研机构相关货物、服务类业绩等客观要素集体研究，择优确定20…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/100e66632f594a1ea22e5ac0ab7900c5.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T18:40:52.774936+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7ea818e2bde0c1f9cf5ff704d01f3995",
+      "title": "陈小江艾尔肯·吐尼亚孜在自治区国资委调研座谈 - 政务动态",
+      "summary": "12月15日，自治区党委书记陈小江、自治区主席艾尔肯·吐尼亚孜在自治区国资委调研并座谈。这是陈小江、艾尔肯·吐尼亚孜在自治区国资委，听取全区国资国企工作汇报，同自治区国资委班子成员和自治区有关部门、区属国有企业及各地州市国资委主要负责同志座谈。 □石榴云/新疆日报记者崔志坚摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/ef5f7dc531894d77a940ea69a18dd485.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T18:40:57.146208+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f70e342688d9eb1f9615c7bea4e0d478",
+      "title": "李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收 - 中央要闻",
+      "summary": "新华社郑州 12月16日电（记者 邹伟）中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫不放松抓好粮食生产，毫不放松巩固拓展脱贫攻坚成果，持续筑牢农业农村发展基础，更好促进农民增收，扎实推进乡村全面振兴。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/7bdedc1c1d6c43df832245ce746cf7c5.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T18:41:09.988442+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d0723e45755610e2fb398de9473eda66",
+      "title": "新华社评论员：为世界经济谋增长，为发展繁荣共担当 - 中央要闻",
+      "summary": "当地时间 12月14日，在二十国集团领导人迈阿密峰会第一阶段会议上，习近平主席发表重要讲话，着眼世界经济面临的新形势新挑战，围绕建设合作伙伴关系、促进世界经济增长提出中国方案，宣示中国同各方共享发展机遇的郑重承诺，引领二十国集团合作正确方向，展现了心系人类前途命运、共促世界发展繁荣的天下情怀和时代担当。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/69ea4addf8a64c4e9798714041c19964.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-16T18:41:14.032559+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
