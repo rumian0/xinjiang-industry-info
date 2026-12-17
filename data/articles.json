@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T03:52:25.842779+00:00",
-  "count": 507,
+  "generated_at": "2026-12-17T14:58:58.793885+00:00",
+  "count": 519,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9658,6 +9658,238 @@
       "region_group": "quanjang",
       "region": null,
       "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dd7f9dbb1b8d426c2d10d0b86c8b036c",
+      "title": "伊犁州天然气利民管道扩建工程各项建设任务有序推进",
+      "summary": "今年以来 ，自治区发展改革委 、能源局 坚持靠前服务、强化统筹调度， 加快推进 伊犁州天然气利民管道扩建工程 建设 ， 目前 工程已进入全面施工阶段。 该项目 建成后 ， 将形成纵贯伊犁河谷的天然气输送主干通道，对 完善 天然气基础设施网络、提升民生用气保障水平具有重要作用。 下一步，自治区发展改革委 、能源局 将持续加大协调服务力度， 推动项目尽早建成投运，更好 惠及沿线群众。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区发展和改革委员会-能源信息",
+      "source_url": "https://xjdrc.xinjiang.gov.cn/xjfgw/c108386/202611/3268f86f3db34e918897753f0c900a4c.shtml",
+      "published_at": "2026-11-19T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:51:15.104148+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c6f3ea9e5972299f0f82e4dcbe673227",
+      "title": "清雪防滑守平安 温情服务暖民心",
+      "summary": "经开区网讯（文 /谭凌铃 ） 寒冬时节，低温降雪天气给群众出行带来不便，乌鲁木齐经济技术开发区（头屯河区）各社区及时铺设防滑毯、组织志愿者开展清雪除冰作业，同时心系一线环卫工人，为他们送上暖心餐，用一桩桩实事筑牢冬日出行安全防线，让严寒中的经开处处暖意融融。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/b079432efe994908bcd3091a264633d5.shtml",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-17T14:52:39.010399+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0e3c58bc9c6a533ee1b814af0fc31f2d",
+      "title": "刚柔并济拆违建 温情服务解民忧 —— 经开区（头区）扎实推进“五拆”专项整治",
+      "summary": "经开区网讯（文 图 /赵悦丹 ） 私自搭建彩板构筑物看似方便经营，实则挤占公共通道、堵塞疏散空间，暗藏重大消防安全风险，既是市容管理痛点，也是公共安全隐患。近日，乌鲁木齐经济技术开发区（头屯河区）城市管理局牵头攻坚，联合王家沟街道等部门（单位）组建专班，对京东物流亚洲一号乌鲁木齐智能产业园 3 号门前集中违法搭建点位开展专项整治，以普法疏导前置、刚性依法执法、便民服务跟进的方式，平稳完成拆除任务，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/8b12182276dd4786aed77a8656538041.shtml",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-17T14:52:41.016714+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8d6178a9ca5b9cb3d03d15fb4c1d5cc8",
+      "title": "“擂台比武”晒妙招 “小巷总理”解难题",
+      "summary": "经开区网讯（文/李丽 图 /郭昌龙 ） 为提升辖区社区（村）党组织带头人业务能力和履职能力，引导基层干部在 “共建美好家园”实践中亮实绩、找差距、谋新篇，营造比学赶超、争先创优的浓厚氛围， 12 月 15 日，乌鲁木齐经济技术开发区（头屯河区）委组织部举办“聚微光·成星海共建美好家园”社区（村）党组织书记“擂台比武”活动。来自各街道的 11 名优秀社区（村）党组织书记同台竞技，交流工作思路、分享治…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/d7c44130d45e4fa790b71a2bd3ea4657.shtml",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-17T14:52:43.014605+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "82f5d5c906d3df00cc6581e5b97ea8a7",
+      "title": "践四力 改文风丨不到2分钟就加一个好友 这场产业供需对接会上最忙的不是推介",
+      "summary": "石榴云 / 新疆日报讯（记者郭宏磊） “政策咨询、手续办理、难题协调、资源对接、市场拓展，大家随时找我们。打电话、发微信、上门都行，我们保证，事事有回音、件件有着落。” 12 月 11 日，乌鲁木齐经济技术开发区（头屯河区）“智造协同·链聚经开”产业供需对接推介会在亚欧商贸中心举办， 400 多家企业到场。作为经开区（头屯河区）中小企业公共服务中心（高铁服务站）负责人，张婷婷不绕弯子的一席话，赢得…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/5eaba1a473664763ae82fb740c26977f.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-17T14:52:53.060577+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f194e71927fa442e4b8102d0b24c4943",
+      "title": "记者感言丨招商不止签约 服务才是底气",
+      "summary": "石榴云/新疆日报讯（记者郭宏磊） 对接会办得实不实，企业会用脚投票。在乌鲁木齐经济技术开发区（头屯河区）产业供需对接推介会上，经开区（头屯河区）中小企业公共服务中心（高铁服务站）负责人张婷婷推介完中小企业公共服务中心的业务内容，不到半小时就添加近 20 位企业联系人，现场咨询热度十足。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/2b0ba7f108c94478b8316598ee52d5a3.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-17T14:52:53.816051+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3aa352f9b43d744005663412f96e2e6d",
+      "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京 - 中央要闻",
+      "summary": "新华社北京 12月17日电 12月17日下午，国家主席习近平圆满结束出席二十国集团领导人第二十一次峰会后回到北京。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/c7b69e0c5d9543d2a0e28d8a349de71d.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:54:25.964292+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4b495904e58b7be9d0bd22fcff9ed486",
+      "title": "“新时代新征程农村一定会有更加光明的前景”——习近平总书记引领农业强国建设 - 中央要闻",
+      "summary": "黑土地积攒力量，黄土地孕育丰收，红土地冬闲不闲。从南至北，春种冬藏，岁稔年丰又一年。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/c65544ce34f14a15b65f0acd2001b8a4.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:54:37.555752+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e844e0036d02e10fc3039a4798c002dd",
+      "title": "新疆自主选育小麦品种跻身“国家队” - 政务动态",
+      "summary": "本报乌鲁木齐 12月16日讯 石榴云/新疆日报记者谢慧变报道：近日，农业农村部发布《2027年国家主要粮油作物优良品种和技术模式》，由自治区农业科学院作物研究所选育的冬小麦新品种“新冬60号”入选国家优良小麦品种名录。这是新疆自主选育冬小麦品种在南疆麦区持续扩面提质、服务国家粮食安全的最新成果。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/37885e1c9fe74963a69b0077dfffbe55.shtml",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:55:03.533581+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "16abdcad0094ff1fee929be70128f3b1",
+      "title": "“媒体+政务”宣讲政策 医保惠民落地有声",
+      "summary": "以往医保政策宣传形式单一、解读生硬、覆盖面有限，部分群众对医保新政、报销标准、办事流程了解不透彻，一定程度上影响惠民政策落地成效。为破解这一难题，11月起，巴州医疗保障局创新宣传思路，打造“媒体+政务”全新宣传模式，与巴州巴广文化传媒有限公司开展为期一年的全媒体战略合作，以多元化、通俗化、场景化传播方式，精准讲透医保惠民政策、讲好医保民生故事。 此次全媒体战略合作围绕九大民生宣传主题系统布局，构建…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/84392a8361fd476281b4b736e6dfec88.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:55:23.011160+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d15b2c3c1c2c319cf85da597be167c89",
+      "title": "戈壁筑通途 铁脉惠南疆——南疆铁路阿巴段扩能改造工程建设纪实",
+      "summary": "茫茫戈壁，铁轨绵延。近期，由中铁二十一局承建的南疆铁路阿克苏至巴楚段扩能改造工程 S1标建成投入使用。作为新亚欧大陆桥经济走廊、中欧班列通道的重要一环，这项工程直面既有单线运能饱和的现实痛点，服务新时代党的治疆方略。广大建设者战风沙、抢天窗、斗寒暑，在塔克拉玛干沙漠北缘铺就了一条服务边疆高质量发展的钢铁通道。 阿巴扩能铁路 S1标全长99.745公里，横跨阿克苏市、阿瓦提县、柯坪县，包括4座会让站…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106217/202612/e6f771d646fe4eca8af293c801ba7fd5.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:55:37.341092+00:00",
+      "region_group": "nanjiang",
+      "region": "akoutai",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c240db3bef9cd8a9f7f332508208524a",
+      "title": "托克逊县推动红枣产业从“卖原料”向“卖产品”转型",
+      "summary": "12月14日，在新疆西域科技有限公司红枣加工车间，一颗颗红枣经清洗、烘干、冷却、光电分选、称重、打包、装箱等工序后发往全国各地。今年以来，该公司已加工红枣460吨、销售100余吨。 工人对红枣进行精选分拣 新疆西域科技有限公司成立于 2019年，总投资5000万元，占地60.24亩。2023年，公司投资500余万元购置红枣、杏子、葡萄干等加工流水线设备，新建2700平方米红枣加工厂房和保鲜库、50…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/f6d49cf0bb7e4bbfbbeaa4ec753e9227.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T14:56:19.747692+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
         "agriculture"
       ],
       "content_type": "news",
