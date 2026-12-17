@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:44:59.755949+00:00",
-  "count": 503,
+  "generated_at": "2026-12-17T03:52:25.842779+00:00",
+  "count": 507,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9582,6 +9582,83 @@
       "region": "kashen",
       "industry_tags": [
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "79debf23d614047072f05ccdfd5bddd1",
+      "title": "农发行新疆分行金融支持新疆棉花产业稳健前行 - 农业农村动态",
+      "summary": "棉花，这朵绽放在天山南北的 “地上云朵”，是新疆最具代表性的特色物产之一。近年来，农发行新疆分行持续强化农业政策性金融服务，立足新疆棉花产业资源禀赋，加快构建从“棉田”到“纱厂”的产购储加销全链条信贷支持体系。截至11月末，该行累计投放棉花全产业链贷款超360亿元，以全链条、全方位金融服务，串联起棉农增收、企业发展、产业振兴的美好图景。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/b16452372272487081ee54a66a1f8c55.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T03:45:17.693707+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bd59742f962fcce04a484a7d340d5af6",
+      "title": "推动农业农村现代化再上新台阶——深入践行习近平总书记重要论述奋力开创“三农”发展新局面 - 农业农村动态",
+      "summary": "年终回望， “三农”发展新图景渐次铺展：重要农产品供给充裕、品质提升；更多村庄面貌一新、宜居宜业；富民产业扎根乡土，乡亲们的笑脸更加真切。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/70cce00b77f7417392023e54c5c4df52.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T03:45:19.263961+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "55ef622aaae3783c26262d759826597a",
+      "title": "开局之年“三农”探新丨从温室到实验室，智能育种提速种业振兴 - 农业农村动态",
+      "summary": "实验室里，育种大模型在海量数据中推演最佳组合；番茄大棚中，机器人手臂上下翻飞间精准完成番茄花蕊授粉……",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/4294a2849b044722b5c407e3f5cae2fa.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T03:45:20.818226+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9d44671c7372fafc30bf94dd286fe96f",
+      "title": "“中美农企交流月”系列活动在京启动 - 农业农村动态",
+      "summary": "本网讯 12月15日，中国农业农村部在京启动“中美农企交流月”系列活动。农业农村部副部长张治礼出席启动会并致辞。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/aab01f3bc3b043b5adc79e787c91efb7.shtml",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "collected_at": "2026-12-17T03:45:22.891249+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
