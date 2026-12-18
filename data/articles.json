@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T03:03:58.409959+00:00",
-  "count": 519,
+  "generated_at": "2026-12-18T14:47:15.596023+00:00",
+  "count": 528,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -9891,6 +9891,181 @@
       "industry_tags": [
         "enterprise",
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8285ed706523f77ab7c3625855358346",
+      "title": "五部门联合印发乳制品提质升级指导意见 新疆多品类纳入产业集群布局 - 农业农村动态",
+      "summary": "日前，工业和信息化部、国家发展改革委、农业农村部、国家卫生健康委、市场监管总局联合印发《乳制品产业提质升级指导意见》，明确 2030年全国乳制品产业高质量发展目标和集约化加工集群布局。文件提出，到2030年，奶类人均年消费量达47公斤以上，规模以上企业稳定奶源比例达90%以上，关键功能基料自给率提升至50%左右。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/97826fd324a94f7ea4a9a1b86f9ddfed.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:41:27.544410+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "53721066f87be5d3699fc0bcf3588db9",
+      "title": "中央农村工作会议在京召开习近平对做好“三农”工作作出重要指示李强出席会议并讲话 - 农业农村动态",
+      "summary": "新华社北京 12月18日电中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年“三农”工作。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/db5931119f0b4ef3a0472af615626373.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:41:28.426807+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d4610ed602ce7422ff3a04df0ad0bacb",
+      "title": "以史润心 知史奋进 经开区推进“新疆两史”专题宣讲走深走实",
+      "summary": "经开区网讯（文图/马晨曦）为深入学习贯彻新时代党的治疆方略，扎实推进党员思想政治建设，持续深化《中国新疆地区历史》《中国新疆地区宗教史》（以下简称“新疆两史”）学习教育，切实引导广大党员牢固树立正确的国家观、历史观、民族观、宗教观、文化观，乌鲁木齐经济技术开发区（头屯河区）委宣传部聚焦不同领域群体开展专题宣讲活动，推动历史认知入脑入心、走深走实，凝聚起维护稳定、推动发展的强大合力。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/1472feee6e1248b5abf786c2be746567.shtml",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T14:41:31.100361+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "074fab58200d6a852df690e6d4789562",
+      "title": "楼顶私自“加盖”两层 经开区依法拆除一处隐蔽违建",
+      "summary": "经开区网讯（文图/郭昌龙）12月16日，乌鲁木齐经济技术开发区（头屯河区）西湖路一小区楼顶一处隐蔽违法建筑被依法强制拆除。该违建从排查发现到拆除完毕，严格遵循法定流程，依次完成巡查告知、联合认定、责令整改、依法强拆等环节，做到程序规范、处置有据。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/2858522ee55c4e0baa126ba8ae25598c.shtml",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T14:41:35.167915+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5b704100efc01e20b9d61332e9a10bbf",
+      "title": "经开区（头区）四届区委第二轮巡察动员部署会召开",
+      "summary": "经开区网讯（文/区委巡察办）12月17日，乌鲁木齐经济技术开发区（头屯河区）四届区委第二轮巡察动员部署会召开。市委常委、区委书记、区委巡察工作领导小组组长周晨出席会议并讲话，强调要深入学习贯彻党的二十届五中全会精神和习近平总书记关于巡视工作的重要论述，坚持问题导向，精准有效开展政治监督，为我区经济社会高质量发展提供坚强政治保障。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/8cb95b6ac91c4511ac4ed71f5576c96b.shtml",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T14:41:37.168175+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1e6ef8d4d51f0bc1e96f2be4085f1fdb",
+      "title": "2026年喀什地区本级财政专户增值保值业务选择资金存放银行项目结果公示 - 通知公告",
+      "summary": "一、项目信息 项目 名称：喀什地区本级财政专户资金保值增值业务选择资金存放银行项目 项目单位：喀什地区财政局 二、评审结果 经评标委员会综合评审，并依据招标文件规定，推荐中标结果如下（含分数）： 1.中国农业银行股份有限公司喀什分行75.15分 2.中国建设银行股份有限公司喀什地区分行73.17分 3.中国工商银行股份有限公司喀什分行68.63分 4.新疆农村商业银行股份有限公司喀什中心支行66.…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106694/202612/dd651fc2af92479793243b55a5d11e6d.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:42:46.737880+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "01ef85bdc017e3381dce8ce9fd3a0638",
+      "title": "战略引领，2026年中美元首互动的重要时刻 - 中央要闻",
+      "summary": "当地时间 12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/f36909ca6e804c8c8cee38e03a9205b8.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:43:06.361363+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "20ca3f0e9425ae347133cc596c430e77",
+      "title": "天山胜利隧道通行车辆超500万辆次",
+      "summary": "乌尉高速天山胜利隧道出口（十二月十日摄）。（记者 王建刚 摄） 记者从中交新疆交通投资发展有限公司获悉，G0711乌尉高速天山胜利隧道自2025年12月26日通车以来，截至12月15日24时，累计通行车辆5027501辆次。其中，乌鲁木齐往和静方向2513340辆次、和静往乌鲁木齐方向2514161辆次，双向车流总体均衡。 天山胜利隧道是乌尉高速的关键控制性工程，隧道里程长、通行环境复杂，安全管理…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/6dddf16955914f52b4d71f25aa96810c.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:43:37.289177+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dbb369c14532f52dc0466059c7c1a936",
+      "title": "自治州宣讲团在各县市宣讲党的二十届五中全会精神",
+      "summary": "连日来，自治州学习贯彻党的二十届五中全会精神宣讲团分赴各县市及库尔勒经济技术开发区开展专题宣讲，面向党政机关干部、乡镇社区工作人员、企业职工、师生代表及基层骨干理论宣讲员等开展分众化宣讲，推动全会精神在基层落地生根。 宣讲围绕党的二十届五中全会重大意义、核心要义与实践任务，聚焦持之以恒推进全面从严治党，系统解读增强党性修养、严密组织体系、正风肃纪反腐等重点部署，结合巴州发展实际，把理论阐释同基层治…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/95efa36b0c444efeb119472a7996526e.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-18T14:44:03.432866+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
