@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T14:09:36.706664+00:00",
-  "count": 528,
+  "generated_at": "2026-12-21T03:00:54.631799+00:00",
+  "count": 529,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10066,6 +10066,27 @@
       "industry_tags": [
         "development_zone",
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "854c5421660bc261068840d91ddc957b",
+      "title": "第三届奎屯-独山子经济技术开发区产教联合体“工会杯”纺织行业职业技能竞赛开赛",
+      "summary": "奎屯融媒讯（记者 李虎） 为进一步促进职业院校与企业、产业间的深度交流，推进奎屯 -独山子经济技术开发区产教联合体建设，加快培养纺织行业高素质劳动者和高技能人才，12月17日，由奎屯-独山子经济技术开发区总工会举办的第三届 奎屯 -独山子经济技术开发区 产教联合体 “工会杯”纺织行业职业技能竞赛开幕。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "奎屯-独山子经济技术开发区",
+      "source_url": "http://kdjkq.xinjiang.gov.cn/ktdsz/kfq/202612/7f418a078e444de5b7390ef3953587a7.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T02:55:44.668299+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
