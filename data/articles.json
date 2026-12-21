@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T03:00:54.631799+00:00",
-  "count": 529,
+  "generated_at": "2026-12-21T17:44:44.506156+00:00",
+  "count": 548,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10087,6 +10087,376 @@
         "development_zone",
         "enterprise",
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7935cdd896429870cffc2dd8f5cfc9ea",
+      "title": "共赴沃野之约 第五届乡村振兴论坛将于12月28日在京举办 - 农业农村动态",
+      "summary": "农谚有云： “冬闲人不闲”。每年十二月份，北方的田野看似渐渐安静下来，冬小麦正在土里扎根，果树在休眠中积蓄养分，南方的冬闲田里，还有庄稼在生长……乡村四时，不因季节而停滞；讨论乡村的人们，也从未停下脚步。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/c716a65f22fd4817bab97271030b6333.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:35:31.442493+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "08b4a0282ac3e348e709dc0f529078c1",
+      "title": "2026年耕地质量保护与提升专家座谈会召开 - 农业农村动态",
+      "summary": "12月17日，由中华全国供销合作总社农资与棉麻局指导，中国农业生产资料流通协会主办的2026年耕地质量保护与提升专家座谈会在京召开。会议以“协同创新生态共建共筑耕地质量新格局”为主题，旨在交流研讨耕地保护与质量提升的创新举措，夯实粮食安全根基，助力提升农业综合生产能力和质量效益。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/0d3023362db8458ea26710789d288a98.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:35:33.436885+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8e95604ab7032972dc12da54b16c2343",
+      "title": "张柱：加快农业农村现代化 扎实推进乡村全面振兴 - 农业农村动态",
+      "summary": "习近平总书记高度重视 “三农”工作，始终从党和国家事业全局统筹谋划推进农业农村现代化，发表一系列重要论述，强调“农业农村现代化关系中国式现代化全局和成色”“提高强农惠农富农政策效能，着力提升农业综合生产能力和质量效益，拓宽农民增收致富渠道”，为加快农业农村现代化、扎实推进乡村全面振兴指明了前进方向、提供了根本遵循。中央经济工作会议提出“要持续筑牢农业农村发展基础”“扎实推进乡村全面振兴”。国务院印…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/bbfc2f1d79814afc8ae7567c3c185b55.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:35:35.683208+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "77a1e7c562412e7ae8a297023374b495",
+      "title": "加装电梯稳步推进 民生幸福“梯”步升温",
+      "summary": "经开区网讯（文图/陈龙）近日，记者走进乌鲁木齐经济技术开发区（头屯河区）铁路花园社区林草家苑小区9号楼看到，加装电梯的框架主体与井道钢结构已经全部安装完毕，电梯井道紧贴楼梯有序矗立，各项施工稳步推进。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/4bc4c2a580a34df48dbf0bd8b949c0eb.shtml",
+      "published_at": "2026-12-21",
+      "collected_at": "2026-12-21T17:35:38.403590+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2e26e617f695d4a419c7e21b3eca5d08",
+      "title": "比技能、赛服务、亮真招！经开区政务服务大比拼“燃”力十足",
+      "summary": "经开区网讯（文图/蔡嘉敏）“请听题：当企业、群众对办事流程提出异议时，窗口工作人员应如何规范回应？”近日，乌鲁木齐经济技术开发区（头屯河区）数字化发展局在亚欧商贸中心搭起政务服务比武擂台。问答环节紧张有序，参赛选手从容作答，现场气氛热烈。来自全区各街道和新疆亚欧商贸发展有限责任公司“综合窗口”的业务骨干同台竞技，一场以赛砺能、以赛促优的政务服务技能比拼正式拉开帷幕。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/7c050e641b864717a49b2ed23e4983a7.shtml",
+      "published_at": "2026-12-21",
+      "collected_at": "2026-12-21T17:35:40.405879+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d94acdba23f67a12d431dfa9c3b51e01",
+      "title": "10款新疆特色糖肽新品面世",
+      "summary": "记者从12月14日举办的昆仑健源（新疆）生物科技有限责任公司2026新品发布会获悉，10款以新疆特色生物糖肽为核心的健康新品面世。新品融合中医九种体质辨识与现代低温酶解工艺，以小分子糖肽为核心，打造“辨体调养、一人一方”的精准康养方案，为推动新疆生物制造产业发展、促进新疆特色农产品高附加值转化注入新动能。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/2f7f25eb365f4c10826d6607387f9188.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-21T17:35:44.406363+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f998b90f10587800c33df86871b33196",
+      "title": "“四看”中国经济有底气 - 中央要闻",
+      "summary": "“当前，中国经济向新向优向好发展，‘十五五’实现良好开局，正在为世界提供越来越多投资机遇、市场机遇、合作机遇。”当地时间12月14日，习近平主席在迈阿密出席二十国集团领导人峰会时发表重要讲话强调。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/56441743f0d842bea20bebe8d260eec8.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:37:46.568027+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0360bccead36383e72f4472fa039777e",
+      "title": "一年两熟 土地生金 - 县市信息",
+      "summary": "12月初，喀什市伯什克然木乡田间，农技人员在查看待播孜然种子。今年喀什市计划冬播孜然6000亩，推广一年两熟种植模式，持续夯实粮经复合种植产能基础。□马福志摄",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/129465cb5c0f4e5eb1b74adc4bec10aa.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:37:54.268110+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fb1de4771c5cb55a44311587bbdcfc4c",
+      "title": "盐碱地长出“小时候的番茄味” - 县市信息",
+      "summary": "12月13日，位于伽师县英买里镇阿亚格英买里村的“喀柿红”水果番茄种植基地里，一串串圆润饱满的“喀柿红”番茄缀在绿叶间，工人忙着采摘、分拣、打包、装车。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/b1fc43f2f01e48669a14d7091e498a8f.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:37:56.361484+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b8388b8f92905496005804700bac8949",
+      "title": "新疆股权交易中心在喀什设立服务基地 - 县市信息",
+      "summary": "本报乌鲁木齐 12月20日讯 石榴云/新疆日报记者王永飞从新疆股权交易中心获悉：近日在喀什举行的2026年喀什专板企业集体授牌暨资本市场对接座谈交流活动上，新疆股权交易中心将10家喀什当地企业纳入喀什专板，并确定喀什国有资产投资经营集团有限公司为新疆股权交易中心喀什服务基地。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/3f83f007477e476cbdfc73359dcf985c.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:37:58.036353+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "06cdb7327f6b5cfb7831b7b3e53880fa",
+      "title": "新疆科技型企业孵化器实行三级认定和动态管理 - 政务动态",
+      "summary": "本报乌鲁木齐 12月18日讯 石榴云/新疆日报记者谢慧变报道：近日，《自治区科学技术厅科技型企业孵化器管理办法》（以下简称《办法》）印发，明确新疆科技型企业孵化器分为基础级、标准级、卓越级三个层级，实行分级认定+年度绩效评价的全流程动态管理，推动孵化器发展模式从量的增长向质的提升转变。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/677a177e096f4b4fbdab9ce65888bba5.shtml",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:38:28.259199+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4bc63b171f5e1beaca40a693d0616e57",
+      "title": "鄂宏达在轮台县和上库高新技术产业开发区调研",
+      "summary": "12月16日，州党委书记鄂宏达在轮台县人民医院，了解群众看病就医情况，并看望河北援疆医生。（记者 杨晓东 摄） 12月16日至18日，州党委书记鄂宏达在轮台县和上库高新技术产业开发区调研，强调要深入学习贯彻党的二十届五中全会和中央经济工作会议精神，完整准确全面贯彻新时代党的治疆方略，以稳定确保发展、以发展促进稳定。 在轮台县，实地了解东辰煤矿、西气东输第一站、中石化西北油田公司、塔里木能源公司建设…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/052bce932af148cbafb82627121266df.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:38:44.509383+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "75e4d5c03db323769ddec9b24a1f291b",
+      "title": "20分钟穿越天山 南北疆物流“提速跑”",
+      "summary": "12月15日，南疆物流园顺丰速运库尔勒转运中心车间内，工作人员对快件按网点进行精准分拣。（记者 景丽君 摄） 隆冬时节，天寒地冻，天山南北物流干线车流奔涌、货流不息，升腾着火热的蓬勃生机。 一年前，乌尉高速正式通车，天山胜利隧道有效打通南北疆物流堵点。这条穿山通道，不仅是缩短时空的便捷通途，更让发展红利顺着滚滚车流普惠天山南北。通车一年来，邮运、快递、货运各环节运转节奏持续优化，南北疆物流运行“时…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/d7da5fe71f0949b3846b3c74abc099d6.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:38:45.939833+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ec7b015f049263795ea2b8e6c8af1ed1",
+      "title": "吐鲁番工业发展势头持续上扬",
+      "summary": "石榴云 /新疆日报记者张瑞麟 戈壁广袤、风光富集、矿产富集，是吐鲁番独有的发展底气。 12月17日，在自治区人民政府新闻办公室“开局起步‘十五五’”系列主题新闻发布会第17场上，吐鲁番市委常委、常务副市长陈岩岭用吐鲁番“前程‘煤’好”“金玉满盆”“风光无限”来概括吐鲁番的禀赋资源，称这里是名副其实的资源聚宝盆。 依托得天独厚的风光、矿产、热能资源，当地以 “跨越火焰山”行动计划为核心抓手，彻底跳出…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/19148177c21543cf98b7dd4e03be31f9.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:39:32.279711+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "094052854c01899698ea52fddc67fb1b",
+      "title": "吐鲁番华能楼兰（鄯善）发电有限公司揭牌成立 总装机264万千瓦设计年发电量132亿千瓦时 文天平、刘建出席并揭牌",
+      "summary": "吐鲁番市融媒体中心讯（记者 刘字昂 刘宇杰） 12月18日，“十五五”重点能源工程支撑性项目——吐鲁番华能楼兰（鄯善）发电有限公司揭牌成立，标志着该项目进入实质性推进阶段，吐鲁番能源产业布局再添关键支点。市委书记文天平，华能新疆公司执行董事、党委书记刘建共同为公司揭牌。 揭牌仪式现场 吐鲁番市融媒体中心记者刘字昂摄 吐鲁番华能楼兰（鄯善）发电有限公司是华能新疆公司在鄯善县设立的全资子公司，承担火电…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/d5952f663318421c9eeb23c53e80dd27.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:39:33.558666+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "energy"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1474735fbbe5ad9f9746089f7d91e287",
+      "title": "吐鲁番市实施“甜蜜葡萄沟”行动计划",
+      "summary": "石榴云 /新疆日报讯（记者拍热扎提·阿不都张瑞麟报道）12月17日，在自治区人民政府新闻办公室举办的“开局起步‘十五五’”系列主题新闻发布会第17场上，吐鲁番市亮出“甜蜜葡萄沟”行动计划蓝图。 吐鲁番市人民政府党组成员、副市长聂艳介绍，面向 “十五五”，吐鲁番市实施“甜蜜葡萄沟”行动计划，构建“3+3+N”农业产业体系，即葡萄、西甜瓜、吐鲁番黑羊3大优势产业，斗鸡、肉苁蓉、三文鱼3大特色产业，蔬菜…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/e8ec4144f91c4b408aa9af8d07022a60.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:39:35.317218+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3ff2ad4466d54704b4fd6d336dbd47e9",
+      "title": "中央农村工作会议精神在吐鲁番市引发热烈反响",
+      "summary": "吐鲁番市融媒体中心讯（记者 张明先 加帕尔 李彦强） 12月17日至18日，中央农村工作会议在北京召开，分析当前“三农”形势，部署2027年“三农”工作。习近平总书记关于做好“三农”工作的重要指示，在吐鲁番引发热烈反响。大家纷纷表示，将深入学习贯彻中央农村工作会议精神，特别是习近平总书记重要指示精神，立足吐鲁番农业资源禀赋，锚定乡村全面振兴目标，抓实特色农业提质增效、农民增收、和美乡村建设等重点任…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/5b0571a26b8d4e048c9df61911484f7e.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:39:40.819753+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8168e92aad225f1d44bc0d26f6a6d17e",
+      "title": "吐鲁番举办“火洲春雨兴商贸 普惠金融惠民生”专项服务活动",
+      "summary": "吐鲁番市融媒体中心讯（文 /图通讯员陈智）12月17日，由吐鲁番市财政局主办，市商务局、人民银行吐鲁番市分行指导，工商银行吐鲁番分行承办的“火洲春雨兴商贸普惠金融惠民生”专项服务活动举行，辖内35名民生商贸领域小微企业代表参加。 活动现场 活动现场，工商银行吐鲁番分行工作人员重点推介普惠贷款、商户收单、消费满减等适配商贸场景的产品服务，通俗解读信贷名词；同步开展金融消费者权益保护宣教，剖析电信诈骗…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106221/202612/850ea7131cc041a7842240f1b11e84a2.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:39:55.113557+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a896e17d5bc2f5d940e2189f5bee93ad",
+      "title": "鄯善县达朗坎乡石油希望小学揭牌",
+      "summary": "12月17日，鄯善县达朗坎乡中心学校石油希望小学揭牌仪式举行。中国石油天然气股份有限公司新疆油田分公司、新疆维吾尔自治区青少年发展基金会及市、县两级教育和团委负责人，以及学校师生代表参加仪式。 仪式上，捐赠单位代表与学校相关负责人共同为学校揭牌。随后，达朗坎乡中心学校相关负责人宣读感谢信，并向中国石油新疆油田分公司赠送锦旗和学生手工作品，表达全校师生的感恩之情。 达朗坎乡中心学校是全国青少年校园足…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106222/202612/665356e5dd604d84bbea532a5a171a78.shtml",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "collected_at": "2026-12-21T17:40:00.318668+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise",
+        "mineral"
       ],
       "content_type": "news",
       "status": "pending",
