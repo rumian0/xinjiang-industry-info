@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T04:45:36.875306+00:00",
-  "count": 552,
+  "generated_at": "2026-12-22T15:39:25.773459+00:00",
+  "count": 554,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10535,6 +10535,46 @@
       "industry_tags": [
         "development_zone",
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2933c20dbe8043c2d8817a94d01edb56",
+      "title": "非遗水饺香飘万家 匠心传承守好“家味”",
+      "summary": "经开区网讯（文图/李丽郭昌龙） 饺子是北方冬至、春节必不可少的传统美食，承载着绵长的民俗底蕴，是中华饮食文化里极具代表性的符号。在乌鲁木齐经济技术开发区（头屯河区），新疆时记老妈食品有限公司总经理、非遗传承人时美英凭借三代相传的手工水饺制作技艺，坚守匠心、探索创新，在守住家常风味的同时打造特色美食品牌，让传统面食文化扎根生长。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/3476d0da245b4f17bfc139e4f9e02e0d.shtml",
+      "published_at": "2026-12-22",
+      "collected_at": "2026-12-22T15:33:38.579835+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "626841a685cb4b2f1bcd62fc8844a1f8",
+      "title": "拆违治乱持续发力 绘就宜居城市画卷",
+      "summary": "经开区网讯（文/谭凌铃） 为持续深化 “五拆”专项行动，连日来，乌鲁木齐经济技术开发区（头屯河区）坚持部门联动、源头治理，紧盯小区私搭彩钢构筑物、围栏圈占公共绿地等群众关切问题，做到发现一处、处置一处，不断消除安全隐患，改善人居环境，切实守护辖区居民公共利益。近期，多起违法建设问题得到妥善处置，以实际行动践行“幸福经开共同缔造”。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/0043e9ee73fa4ee098867250a83ce9af.shtml",
+      "published_at": "2026-12-22",
+      "collected_at": "2026-12-22T15:33:40.565992+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
       ],
       "content_type": "news",
       "status": "pending",
