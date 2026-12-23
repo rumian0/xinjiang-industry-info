@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T03:56:56.635242+00:00",
-  "count": 554,
+  "generated_at": "2026-12-23T15:35:54.183323+00:00",
+  "count": 555,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10575,6 +10575,25 @@
       "region": "wulumuqi",
       "industry_tags": [
         "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "66a18c7cd5443f8fb2d6a5d58bc377a3",
+      "title": "完善利用监管制度 强化水生野生动物保护——农业农村部法规司、渔业渔政管理局负责人就《中华人民共和国水生野生动物利用管理办法》答记者问 - 农业农村动态",
+      "summary": "本网讯 12月4日，农业农村部公布了《中华人民共和国水生野生动物利用管理办法》（以下简称《办法》），将于2027年3月1日起施行。近日，农业农村部法规司、渔业渔政管理局负责人接受记者采访，对《办法》进行了解读。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/9cc937212aea4a63a2ac173a0d13dcde.shtml",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "collected_at": "2026-12-23T15:30:15.547339+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
