@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T04:00:16.285286+00:00",
-  "count": 556,
+  "generated_at": "2026-12-24T15:32:09.635263+00:00",
+  "count": 559,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10613,6 +10613,64 @@
       "region": null,
       "industry_tags": [
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3594af4a005879919a641b52e6192106",
+      "title": "“坪友圈”里议安全 沿街拆违护平安",
+      "summary": "经开区网讯（文图/马晨曦） 近日，乌鲁木齐经济技术开发区（头屯河区）城市管理局联合王家沟街道西坪社区共同推进 “五拆”（拆违、拆危、拆临、拆乱、拆丑）专项整治，对 锦绣家园小区沿街私搭乱建开展集中清理，还路于民、消除安全隐患。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c1035f70e92a4e32b4839f750aa4b3a2.shtml",
+      "published_at": "2026-12-24",
+      "collected_at": "2026-12-24T15:25:57.447466+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "00eccd5bf1ada823314f7bb0c06d1d5c",
+      "title": "穿山赢黄金秒 通途续生命章——乌尉高速筑就南疆生命通道",
+      "summary": "凌晨，在天山胜利隧道内，一辆“120”急救车驶往乌鲁木齐。（记者 陈彦强 摄） 2025年12月26日，乌尉高速全线通车。天山天堑变通途，库尔勒至乌鲁木齐通行时间由7小时压缩至3.5小时，南北疆时空格局迎来质变。 2025年12月28日，通车仅两天，巴州危重患儿完成跨天山极速转诊，全程仅用时2小时47分。正是新路速度，成功为生命救治抢下了至关重要的黄金窗口。 这条穿越天山的交通大动脉，既是联通南北…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/d6b21a0bfe214f6aa6a28160b057395f.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-24T15:28:33.496176+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bebbc29e8dd02f32949c6199d05928d7",
+      "title": "巴州7项成果入选2026年度自治区科学技术奖",
+      "summary": "近日，2026年度自治区科学技术奖评审结果公示，巴州共有7项成果入选。其中，一等奖1项、二等奖3项、三等奖3项。 一等奖是中国首口万米井钻探工程技术创新（中国石油天然气股份有限公司塔里木油田分公司）；二等奖是库车山前复杂构造安全高效钻井关键技术与工业化应用（中国石油天然气股份有限公司塔里木油田分公司牵头），富满油田超复杂碳酸盐岩高效完井提产关键技术与规模应用（中国石油天然气股份有限公司塔里木油田分…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/ff9e4ae672a94ca3bf1be223447bd0c5.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-24T15:28:41.803488+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "mineral"
       ],
       "content_type": "news",
       "status": "pending",
