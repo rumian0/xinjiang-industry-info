@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T15:32:09.635263+00:00",
-  "count": 559,
+  "generated_at": "2026-12-25T03:46:33.018301+00:00",
+  "count": 560,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10671,6 +10671,25 @@
       "industry_tags": [
         "enterprise",
         "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6e85b8fbc1161c7ac49aa71fc5d4dcfa",
+      "title": "新疆维吾尔自治区拟通过认定化工园区（化工产业集中区）（第十一批）名单",
+      "summary": "根据 工业和信息化部 、应急管理部等六部委联合印发的《关于印发 < 化工园区建设标准和认定管理办法（试行） > 的通知》（工信部联原〔 2021 〕 220 号）精神，按照自治区工业和信息化厅、应急管理厅等七厅局联合印发的 《关于印发 < 新疆维吾尔自治区化工园区建设标准和认定管理办法 > 的通知》（新工信石化 〔 2026 〕 3 号） 要求，经园区主动申报，喀什地区工业和信息化局会同本级相关部…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅-通知公告",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202612/ada4af5e44804b3f80b7ac48c9669e6b.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-25T03:40:34.164561+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "development_zone"
       ],
       "content_type": "news",
       "status": "pending",
