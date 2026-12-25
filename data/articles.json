@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T03:46:33.018301+00:00",
-  "count": 560,
+  "generated_at": "2026-12-25T15:35:14.557564+00:00",
+  "count": 570,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10690,6 +10690,201 @@
       "region": "kashen",
       "industry_tags": [
         "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "66d0adc49ac32dc4caf6a1c6d9d8e8be",
+      "title": "自治区政府召开常务会议 研究推进乡村振兴战略等 - 农业农村动态",
+      "summary": "天山网 -新疆日报讯（记者张艳芳报道）12月23日，自治区主席艾尔肯·吐尼亚孜主持召开自治区政府常务会议，深入学习贯彻习近平总书记近期重要讲话重要指示精神，按照自治区党委安排，研究推进乡村振兴战略、贯彻落实河湖长制、挥发性有机物环境保护税适用税额、道路交通安全等工作，审议通过《新疆维吾尔自治区自然灾害调查评估办法》等。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/a3cab66a9fd14106be139e0bcdcca74d.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:28:54.321791+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "transport_logistics",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4456a40c33a6f4f4320ff4de41094f37",
+      "title": "理润经开！“维泰之声”沉浸式宣讲 身边故事直抵人心",
+      "summary": "经开区网讯（文图/蔡嘉敏） 近日，为学习宣传贯彻党的二十届五中全会精神，推动党的创新理论走深走实，第四届 “维泰之声”金牌宣讲团先后走进头屯河区人民检察院、乌鲁木齐经济技术开发区（头屯河区）火车西站街道西林社区，为检察干警、辖区干部群众带来一场有温度、有力量、有共鸣的沉浸式理论宣讲。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/97033105d2bb41ce9e3fb6b513589059.shtml",
+      "published_at": "2026-12-25",
+      "collected_at": "2026-12-25T15:28:56.934844+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "55af7ab4bb0a320acb85b32dc3cee50c",
+      "title": "李娜：“积分聚力”激活基层治理合力",
+      "summary": "经开区网讯（文图/李丽） “平安社区是我们共同家园，贴心服务微笑相迎在身边，一件件小事办成了暖阳，老旧路面换新颜……”一段轻快温暖的旋律，最近常常在乌鲁木齐经济技术开发区（头屯河区）头屯河街道平安社区的小区居民群里响起。这首《平安社区之歌》出自社区老党员侯玉新。曾经，他是小区里出了名的“较真”，楼道灯不亮、路面坑洼，总会第一时间向社区反映。看着小区环境一天天变美、邻里越来越和睦、居民参与家园建设的…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/a39f6d5d54dc49c6b1b4134f9e4b0f8d.shtml",
+      "published_at": "2026-12-25",
+      "collected_at": "2026-12-25T15:28:59.322165+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "04ce4abea35422f7fee33ca07788abb2",
+      "title": "拆违除隐患 拆丑提颜值 经开区纵深推进“五拆”专项行动",
+      "summary": "经开区网讯（文图/马晨曦） 私搭违建暗藏安全隐患，市容乱象拉低人居品质。近日，乌鲁木齐经济技术开发区（头屯河区）高铁街道扎实推进 “五拆”（拆违、拆危、拆临、拆乱、拆丑）专项整治，对辖区私搭乱建、市容突出问题分类摸排、劝导整改、闭环销号，从源头消除安全风险，持续擦亮城市面貌，不断提升群众居住获得感。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/5191ac36f069453baf320b8dc3c89349.shtml",
+      "published_at": "2026-12-25",
+      "collected_at": "2026-12-25T15:29:01.145909+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "90ec57bd02561e9bf7023ee550900fbc",
+      "title": "乌鲁木齐经开区（头屯河区）城市管理进社区工作经验入选全国典型",
+      "summary": "石榴云 / 新疆日报讯（记者魏红萍） 12 月 23 日，记者从乌鲁木齐市城市管理局（城市管理行政执法局）获悉，住房城乡建设部办公厅近日印发《城市管理进社区工作典型经验做法清单（第二批）》，乌鲁木齐经济技术开发区（头屯河区）“构建城市协同治理体系、提升社区公共空间治理效能”成功入选。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119845/202612/63abc170c1b14017be6be2af4173b749.shtml",
+      "published_at": null,
+      "collected_at": "2026-12-25T15:29:08.535439+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3038b972fa575b516c117479d15929e9",
+      "title": "全国首个《绿色尿素》团体标准在库尔勒发布",
+      "summary": "12月23日，全国首个《绿色尿素》团体标准新闻发布会在库尔勒举行，发布标准内容及认证实施路径，同时为企业颁发尿素、合成氨及乙烯碳足迹三项核查证书。 尿素是主要氮肥品种，也是合成氨重要下游产品，其绿色低碳水平事关农业绿色发展和工业碳排放双控目标落地。长期以来，行业缺少统一的绿色尿素评价口径与分级判定依据，制约绿色工艺落地、产品认证和绿色消费推广。 中国氮肥工业协会法定代表人顾宗勤介绍，2026年，中…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/5cd9b41b6423485bb45d6f9d8a0a1e61.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:31:37.093714+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bdf5fc10ad8088d813421807dd188314",
+      "title": "巴州与哈萨克斯坦阿克托别经济特区深化油服产业合作",
+      "summary": "22日至23日，巴州搭建跨境交流平台，组织州域内优质油服企业与哈萨克斯坦阿克托别经济特区开展对接交流，通过座谈磋商、实地观摩、合作签约，实现园区结对、校企联动双向突破。 哈萨克斯坦商务代表团先后走进库尔勒经济技术开发区5家代表性油服企业，实地了解生产研发、装备制造、工程运维等情况，对开发区油服产业专业化、标准化、国际化发展水平给予高度认可。 哈萨克斯坦阿克托别经济特区是该国重要油气产业集聚区，产业…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/027bbcf5b0534bd5b65e16d76d30697c.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:31:39.479252+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
+        "mineral"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "df4d6d7a95761858c3288ecb03ec6a4c",
+      "title": "新疆放心消费“双承诺”单位超12400家",
+      "summary": "本报乌鲁木齐 12月24日讯石榴云/新疆日报记者索蓉芝从自治区市场监督管理局获悉：截至12月23日，我区已完成自治区2026年十件民生实事“开展安心消费行动”中，“保障消费者权益”相关工作任务，新增线下无理由退货承诺单位612家，放心消费承诺单位1605家。至此，新疆放心消费“双承诺”单位增至12472家。 在推进放心消费和线下无理由退货承诺方面，自治区市场监管局积极引导旅游景区、食品生产加工企业…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106217/202612/c599c718b0614c2485b9bbef3b586883.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:31:43.605319+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "058225574057525381c29a7131bf015e",
+      "title": "吐鲁番艾丁湖牵手台湾南投日月潭缔结“姊妹湖”",
+      "summary": "12月23日，吐鲁番艾丁湖与台湾南投县日月潭正式缔结为“姊妹湖”，艾丁湖成为西北地区首个与日月潭结对的湖泊。 本次活动由海峡两岸姊妹湖产业协作年会秘书处等牵头主办。双方将搭建常态化文旅交流合作平台，整合品牌资源，放大联动效应，建立互利共赢长效合作机制，持续擦亮 “姊妹湖”共建品牌，推动两地文旅协作提质增效，为湖泊生态共护、特色产业联动注入新动能，助力两岸文旅市场协同繁荣、融合发展。 据了解，日月潭…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106219/202612/76fb3cbc2a8147e5ade40ba877bf374a.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:32:03.741397+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "20f947929bc5aef3655b4068bf37d955",
+      "title": "吐鲁番市召开退役军人事务和双拥工作新春座谈交流会",
+      "summary": "吐鲁番市融媒体中心讯（ 记者 阿地兰）12月24日，吐鲁番市举办“火洲迎春忆军旅·百年铸魂启新程”新春座谈交流会，通报2026年度全市退役军人事务和双拥工作成效，安排部署2027年重点工作任务。驻吐部队代表、退役军人代表、退役军人志愿服务队、军创企业代表等齐聚一堂，追忆军旅岁月，共叙军民鱼水深情，共商双拥共建和退役军人服务保障工作。 座谈会上，驻吐部队、市第六小学、高昌区红星片区、托克逊县博斯坦镇…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "吐鲁番市人民政府",
+      "source_url": "https://www.tlf.gov.cn/tlfs/c106221/202612/34d676f31b2d436ba7ea0451f08241b6.shtml",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "collected_at": "2026-12-25T15:32:16.621170+00:00",
+      "region_group": "beijiang",
+      "region": "tulufan",
+      "industry_tags": [
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
