@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T03:46:36.758501+00:00",
-  "count": 571,
+  "generated_at": "2026-12-28T18:36:30.153944+00:00",
+  "count": 578,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10904,6 +10904,143 @@
       "region": "yili",
       "industry_tags": [
         "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5c9a32d0347e2379cf5f4366ae903c45",
+      "title": "关于组织推荐第二批国家中小企业公共服务示范平台（基地）创建对象的通知",
+      "summary": "各地、州、市工业和信息化局： 为认真落实《关于开展第二批国家中小企业公共服务示范平台（基地）创建对象推荐及第一批示范平台（基地）创建对象中期评测工作的通知》（工信部企业﹝2026﹞636号），根据《国家中小企业公共服务示范平台（基地）创建管理办法》（工信部企业﹝2025﹞225号）（以下简称《管理办法》），现就组织推荐第二批国家中小企业公共服务示范平台（基地）（以下简称示范平台）创建对象有关事项通…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区工业和信息化厅-通知公告",
+      "source_url": "https://gxt.xinjiang.gov.cn/gxt/tzgg/202612/76abe9446eca41c3873e3df72c7bd9d4.shtml",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "collected_at": "2026-12-28T18:31:08.974783+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "57018c24a5b9762409c9143cfdb1d351",
+      "title": "让绿美乡村有看头更有奔头 - 农业农村动态",
+      "summary": "良好生态是乡村全面振兴的重要支点。截至目前，新疆已完成 6534个村庄绿化美化建设，村庄绿化覆盖率超过25%。遍布天山南北的连片新绿，勾勒出了各具韵味的乡村风貌，也蕴积着生态惠民、产业赋能的发展动能，让绿美乡村有看头更有奔头。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/82cbd452dd4542909f4d3ac79f648a9a.shtml",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "collected_at": "2026-12-28T18:32:02.524308+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7cebccb0bf2a9e6b4153117014813b39",
+      "title": "以“焊”论英雄，经开区“工会杯”职工焊接技能竞赛上演硬核较量",
+      "summary": "经开区网讯（文图/郭昌龙） 焊花飞溅，弧光闪烁。近日，卓郎新疆智能机械厂区里，一场 “较真”的比拼正在进行。由乌鲁木齐经济技术开发区（头屯河区）总工会主办，白鸟湖街道工会联合会承办的“工会杯”职工焊接技能竞赛开赛。来自辖区装备制造领域 8 家企业的 30 名在岗焊工，戴着防护面罩、手握焊枪，同台亮绝活、找差距。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/9a4d428fb94a459db820fe0b58a3bd13.shtml",
+      "published_at": "2026-12-28",
+      "collected_at": "2026-12-28T18:32:06.181319+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "945387821ff9aa1d033be884fcd96166",
+      "title": "七十载扎根筑城 新征程笃行致远——维泰股份举行成立70周年庆祝大会",
+      "summary": "经开区网讯（文图/郭昌龙） 12 月 26 日，乌鲁木齐经济技术开发区（头屯河区）区属国有企业新疆维泰开发建设（集团）股份有限公司成立 70 周年庆祝大会在新景中心举行，本次大会以“七十载初心如磐新征程笃行致远”为主题，公司干部职工、上下游合作伙伴齐聚一堂，回望奋斗历程、共话发展愿景，共同见证企业发展的荣光时刻。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/8b424611b5eb4fdfb59f88435c9835dc.shtml",
+      "published_at": "2026-12-28",
+      "collected_at": "2026-12-28T18:32:07.914819+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "228192b64edfbc3be269f67ca3215590",
+      "title": "家校社同心 共筑书香校园 2026年“全民阅读·书香经开”  活动展示阅读育人成果",
+      "summary": "经开区网讯（文图/马晨曦） 近日，乌鲁木齐经济技术开发区（头屯河区） 2026 年“全民阅读·书香经开”家校社共建“书香校园”暨中小学整本书阅读成果展示活动，在乌鲁木齐市第 156 中学（兵团二中经开校区）举行。本次活动由经开区（头区）委宣传部、区教育局主办，以“学校领读、家庭伴读、社会助读，共建‘书香经开’”为主题，集中展示全区中小学阅读工作成效，推动家校社协同育人走深走实。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/06d88e1ea72a4da9a6652baca31fdf16.shtml",
+      "published_at": "2026-12-28",
+      "collected_at": "2026-12-28T18:32:09.989803+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "136db447b973c46373e684866feb75d2",
+      "title": "天山胜利隧道长出“智慧躯体”和“超级大脑”——世界最长高速公路隧道通车一年运营安全观察",
+      "summary": "天山胜利隧道全息综合监测系统。（记者 王建刚 摄） 如果一条隧道有生命，它会是什么样子？ 12月26日，天山胜利隧道通车满一年。一年来，500多万辆车从它身体里穿过，7万多起异常事件被提前发现，零重大事故、零人员伤亡。 但真正让人意外的是，这条隧道长出了“眼睛”“手”“嘴”“腿”，还有一颗“大脑”。 日前，记者走进位于隧道南出口约3公里处的天山胜利隧道运营管理中心。大屏上，22.13公里隧道全息实…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/a29d61e08eef47ffa2dff26e1e59abca.shtml",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "collected_at": "2026-12-28T18:34:01.456719+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b698124c2df8d7a71c8b0ce3c25e9735",
+      "title": "乌尉高速通车成果暨文旅农特推介会举行",
+      "summary": "26日，乌尉高速通车成果暨文旅农特推介会在和静县阿拉沟服务区举行。活动由自治区交通运输厅、乌鲁木齐市人民政府、巴州人民政府、中国交通建设集团主办，巴州党委宣传部、巴州作家协会、中交新疆交通投资发展有限公司承办，集中展示G0711乌鲁木齐至尉犁高速公路全线通车一年来的建设运营成果，推介沿线文旅资源和特色农产品。 G0711乌尉高速全长324.7公里，2025年12月26日全线通车。控制性工程天山胜利…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/316ce47713284b77a4e7f19ccba06a3d.shtml",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "collected_at": "2026-12-28T18:34:15.462112+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics",
+        "agriculture"
       ],
       "content_type": "news",
       "status": "pending",
