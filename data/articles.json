@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:08:48.158004+00:00",
-  "count": 570,
+  "generated_at": "2026-12-28T03:46:36.758501+00:00",
+  "count": 571,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -10885,6 +10885,25 @@
       "region": "tulufan",
       "industry_tags": [
         "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "36742b336d59aa854483f0f8b32fd73c",
+      "title": "奎屯市工会第八次代表大会召开",
+      "summary": "奎屯融媒讯（记者 成晗 汤灿 魏嘉慧 周映彤） 12月25日，奎屯市工会第八次代表大会召开。大会全面总结过去五年全市工会工作成效，谋划部署今后五年目标任务。奎屯市委书记、奎屯—独山子经济技术开发区党工委书记 皮履屏 出席会议并讲话，伊犁州总工会党组成员、教育工会主席玛丽雅 ·买买提到会指导。市四套班子相关领导、全市各行各业工会代表参加会议。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "奎屯-独山子经济技术开发区",
+      "source_url": "http://kdjkq.xinjiang.gov.cn/ktdsz/kfq/202612/973e4db2302845f699a997639ab120fa.shtml",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "collected_at": "2026-12-28T03:42:37.307257+00:00",
+      "region_group": "beijiang",
+      "region": "yili",
+      "industry_tags": [
+        "development_zone"
       ],
       "content_type": "news",
       "status": "pending",
