@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T18:36:30.153944+00:00",
-  "count": 578,
+  "generated_at": "2026-12-29T05:13:18.222685+00:00",
+  "count": 582,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -11041,6 +11041,84 @@
         "enterprise",
         "transport_logistics",
         "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e5c09091f8780e185dde2d01bd908fc8",
+      "title": "新华视点丨特色产业多点开花 乡土风物赋能振兴 - 农业农村动态",
+      "summary": "河南栾川，以老君山的秀美风光闻名。如今，生长于当地山野间的蕙兰，也逐渐成为栾川的一张特色名片。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/ec3fa705168f444281c708bf020446e4.shtml",
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "collected_at": "2026-12-29T05:08:12.445686+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "52831d9c418be24dc513a19b6a692a9c",
+      "title": "长篇报告文学《天山奇迹——天山胜利隧道建设纪实》发布",
+      "summary": "《天山奇迹——天山胜利隧道建设纪实》发售现场。（石榴云/新疆日报记者 王立华 摄） 26日，由自治区交通运输厅、巴州党委宣传部、巴州作家协会、中交新疆交通投资发展有限公司联合主办的“天山畅行·胜境物华”乌尉高速通车成果展暨文旅农特推介会，在天山胜利隧道出口端阿拉沟服务区举办。活动现场，长篇报告文学《天山奇迹——天山胜利隧道建设纪实》对外发布。 《天山奇迹——天山胜利隧道建设纪实》是作家兰天智继报告…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/47e754f9cd824b71a5cf2779b0afd1da.shtml",
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "collected_at": "2026-12-29T05:10:25.302565+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a998cde35d3de278bc117baa14c6d023",
+      "title": "库尔勒梨城机场年货邮吞吐量突破1万吨",
+      "summary": "28日，记者从新疆天翼国际物流有限责任公司库尔勒分公司获悉，由该公司运营保障的 库尔勒梨城机场 货运业务年度累计货邮吞吐量突破1000万公斤（1万吨）大关，刷新历史纪录。这一突破，成为库尔勒梨城机场货邮保障能力和该公司专业化运营发展的重要里程碑。 统计数据显示，由新疆天翼国际物流有限责任公司库尔勒分公司运营保障的库尔勒梨城机场货邮吞吐量，较去年同期的920.07万公斤净增79.93万公斤，同比增长…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/f75e0dd1186d4ff7954621727e9ba122.shtml",
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "collected_at": "2026-12-29T05:10:33.723610+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise",
+        "transport_logistics"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7a121e59e9c334be050e5f72793ba9e3",
+      "title": "巴州五省（市）联游特色旅游专列返程归来",
+      "summary": "27日，库尔勒火车站暖意融融。由巴州首发的五省（市）联游特色旅游专列返程归来，为期16天的跨省之旅圆满收官。300余名各族游客，带着一路见闻和满满喜悦平安回到梨城。 站台上，巴州文旅集团工作人员早早等候。大家捧上热气腾腾的奶茶，为归来的游客们送上暖心问候，并发放装有餐饮、住宿优惠券的文旅红包。 这趟专列12日从库尔勒启程，途经重庆、广州、桂林、张家界、兰州等地。一路上，游客们饱览山水风光，感受不同…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/ce46ea37c9934e76a89b03cc48982998.shtml",
+      "published_at": "2026-12-29T00:00:00+08:00",
+      "collected_at": "2026-12-29T05:10:35.278288+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise"
       ],
       "content_type": "news",
       "status": "pending",
