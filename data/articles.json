@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T05:13:18.222685+00:00",
-  "count": 582,
+  "generated_at": "2026-12-29T16:20:13.175488+00:00",
+  "count": 588,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -11118,6 +11118,121 @@
       "region_group": "nanjiang",
       "region": "bayin",
       "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8be1f467bd08516b15b66131c224b76b",
+      "title": "清堵除患畅通道 长效管护暖民心 —— 高铁街道天鹅湖社区扎实推进“五拆”专项行动",
+      "summary": "经开区网讯（文图/郭昌龙）冬日，乌鲁木齐经济技术开发区（头屯河区）高铁街道天鹅湖社区坤盛园小区楼道焕然一新，曾经堆放在转角处的花盆、废旧家具全部清理完毕。近期，天鹅湖社区联合高铁街道行政综合执法队，紧扣“五拆”专项行动部署，聚焦楼道堆物、小区公共区域杂物乱堆等突出乱象集中攻坚，全力打通守护群众安全的“生命通道”。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/3150e960519649e8aae3002d2d981aa3.shtml",
+      "published_at": "2026-12-29",
+      "collected_at": "2026-12-29T16:14:42.002792+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "63d1aec35bba015cef02b039d3b17681",
+      "title": "十万现金失而复得！拾金不昧暖人心，文明经开显温情",
+      "summary": "经开区网讯（文图/通讯员李建军）“真没想到，丢了两天的10万元能一分不少找回来，乌鲁木齐太暖了！”12月26日下午，从杭州来乌鲁木齐参加公司年会的周女士，在青水湾社区派出所民警的见证下，接过失而复得的现金，送上锦旗，向拾金不昧的买买提·阿吾提一家和连日奔走帮忙寻找失主的工作人员致谢。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/68cfd32d1bcc448b96d51bd2bfab5a18.shtml",
+      "published_at": "2026-12-29",
+      "collected_at": "2026-12-29T16:14:44.521338+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dc8385ff8afe2abb28e07114dde5a050",
+      "title": "国家级名单！经开区（头屯河区）企业入选",
+      "summary": "经开区网讯（文/牛岚图/郭昌龙）中试是在接近真实生产的条件下，对实验室技术进行放大验证的环节，是科研成果走向市场的关键一步。对大型农机产品而言，图纸方案再好，也不等于机器下地就能稳定作业。过去，一台收获机从图纸到量产，最欠缺的是整机级、带真实物料的连续可靠性验证；台架空载测试难以发现变负荷、堵料、振动疲劳、电液匹配等方面的隐患。新疆农田规模大、农机作业负荷高，抢收期需长时间满载，加之风沙粉尘大、作…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/48f8b7bc170c4082b9bb27216ce2db9a.shtml",
+      "published_at": "2026-12-29",
+      "collected_at": "2026-12-29T16:14:46.397569+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4dd9ea2fea8c2cc8471ec235ebe9e041",
+      "title": "以赛促研展风采 精品课堂提质效 经开区开展党员干部教育培训首轮“精品课”评选活动",
+      "summary": "经开区网讯（文图/马晨曦）为深入学习贯彻党的创新理论，持续夯实党员干部教育培训根基，建强优质师资队伍、充实精品课程资源库，近日，乌鲁木齐经济技术开发区（头屯河区）区委组织部、区委党校联合举办全区党员干部教育培训首轮“精品课”说课评选活动。来自新疆艺术学院马克思主义学院及区委党校的7名教师同台竞技、互学互鉴，以说课展示推动教研提质，持续提升党员干部教育培训质量。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c50e0b2dc7674399a89a81d68f55473d.shtml",
+      "published_at": "2026-12-29",
+      "collected_at": "2026-12-29T16:14:50.044757+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f93384b51b541c153a7bbc9209c10898",
+      "title": "聚焦产业赋能推动区域高质量发展 头屯河区人大常委会组织人大代表开展集中视察活动",
+      "summary": "经开区网讯（文图/陈龙）为深入践行全过程人民民主，充分发挥人大代表监督作用，掌握辖区产业发展运行态势，近日，头屯河区人大常委会组织百余名人大代表开展集中视察活动，代表们分为两组先后前往金风科技白鸟湖创新中心、新疆极速兔供应链管理有限公司转运中心等企业和项目现场，近距离了解产业发展、企业经营运行情况，为全区经济社会高质量发展凝聚共识、汇聚合力。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/655c4ef294fb4ef18e08bb3c6bab7b2b.shtml",
+      "published_at": "2026-12-29",
+      "collected_at": "2026-12-29T16:14:51.819854+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "37efe8f0e67e0b0ce2d6979391dfc1eb",
+      "title": "“疆企·主席面对面”协商座谈会举行政企携手全面提升园区（开发区）竞争力 - 政务动态",
+      "summary": "本报乌鲁木齐 12月28日讯 石榴云/新疆日报记者李杨报道：28日下午，自治区政府、自治区政协举行“疆企·主席面对面”协商座谈会。会议围绕“聚产业强企业，全面提升园区（开发区）能级和竞争力，助力经济高质量发展”主题，组织企业家代表、政协委员与自治区政府及相关部门负责同志面对面交流协商。自治区党委副书记、自治区主席艾尔肯·吐尼亚孜出席会议并讲话，自治区政协主席努尔兰·阿不都满金主持会议。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106691/202612/f97ebf789b6b4936b379fd28329eec78.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-29T16:17:19.003991+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
         "enterprise"
       ],
       "content_type": "news",
