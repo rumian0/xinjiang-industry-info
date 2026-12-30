@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T04:01:52.298521+00:00",
-  "count": 588,
+  "generated_at": "2026-12-30T15:52:01.473579+00:00",
+  "count": 595,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -11233,6 +11233,140 @@
       "region": "wulumuqi",
       "industry_tags": [
         "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "73143dcdf76ffdbe13912b06e2b782a7",
+      "title": "农业农村部部署做好元旦、春节期间农产品质量安全监管工作 - 农业农村动态",
+      "summary": "本网讯近日，农业农村部印发通知，要求各地增强风险防范意识，细化工作举措，做好元旦、春节（以下简称 “两节”）期间农产品质量安全监管工作。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区农业农村厅",
+      "source_url": "https://nynct.xinjiang.gov.cn/xjnynct/c113576/202612/5494686726964c7ca40cefa0623498a1.shtml",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "collected_at": "2026-12-30T15:46:36.847485+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4f5c91a1c565f910f5f37db3ff175e96",
+      "title": "11支队伍同场联排 经开区（头区）社火区级彩排紧锣密鼓",
+      "summary": "经开区网讯（文图/杨紫月） 12 月 28 日，乌鲁木齐经济技术开发区（头屯河区）文体中心里鼓声阵阵、扇影翻飞， 2027 年春节社火群众文化活动区级联排在这里分时段举行。第三届“打起手鼓·舞起龙”社火展演活动由此进入倒计时——来自全区 11 个街道的 11 支队伍、 653 名演员当天会合，按照正式演出标准完整走场，重点打磨上下场衔接、舞台调度、音响配合和候场组织。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/920ae6e3cca946afbc80d94b177e066a.shtml",
+      "published_at": "2026-12-30",
+      "collected_at": "2026-12-30T15:46:45.360813+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "445617f676ac7a799ac16d03a97c7b01",
+      "title": "与城共生 担当为要——建投集团二十载服务经开区高质量发展纪实",
+      "summary": "经开区网讯（文/杜元元） 2026 年，乌鲁木齐经济技术开发区建设投资开发（集团）有限公司（以下简称“建投集团”）迎来成立二十周年。二十年来，集团累计完成营业收入 861.58 亿元、利润总额 72.17 亿元、上缴国有资本收益 36.44 亿元、缴纳税款 51.76 亿元。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c3f6ba793f5e41fab668c12d7eb50d84.shtml",
+      "published_at": "2026-12-30",
+      "collected_at": "2026-12-30T15:46:47.212758+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone",
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "76e6dc4f21f82ef552686323682e2e25",
+      "title": "乌鲁木齐市“全民反恐 共创平安”反恐怖宣传教育活动在经开区启动",
+      "summary": "经开区网讯（文/李丽） 在《中华人民共和国反恐怖主义法》颁布十一周年之际， 12月28日，乌鲁木齐市“全民反恐共创平安”反恐怖宣传教育活动启动仪式在乌鲁木齐经济技术开发区（头屯河区）举行。启动仪式上，经开区（头区）反恐怖工作领导小组副组长宣读了《全民反恐共创平安》倡议书，倡议全社会认真贯彻落实党中央关于反恐怖斗争各项重大决策部署，认真学习宣传《中华人民共和国反恐怖主义法》和有关法律、法规，自觉践行…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/42bdb06729f94f499d9bdbfff9bb3b5c.shtml",
+      "published_at": "2026-12-30",
+      "collected_at": "2026-12-30T15:46:52.696548+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6072c0bf524d0779453da6b77f1b2150",
+      "title": "包容增长，让发展成果更多更公平惠及各国人民——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四 - 中央要闻",
+      "summary": "二十国集团（ G20）领导人第二十一次峰会日前在美国迈阿密举行。习近平主席围绕“增长和去监管”“能源富足”和“创新”议题，发表重要讲话，议题各有侧重，关切一以贯之：世界如何实现发展，发展机遇如何共享，发展成果如何更多更公平惠及各国人民？",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106690/202612/af61efe18fdf43eba2c3c2793b4addd9.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-30T15:48:23.224237+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "84017ade101e54a1bdbb384a38ba0a1b",
+      "title": "“孔雀河上·梨城繁灯卷”新春花灯展布展进入收尾阶段",
+      "summary": "十二月二十九日，库尔勒市民在“孔雀河上·梨城繁灯卷”新春花灯展布展现场参观。（记者 杨柳青 摄） 新年氛围已悄然漫上孔雀河畔。29日，记者实地探访孔雀河滨河步道时看到，“孔雀河上·梨城繁灯卷”新春花灯展布展工作进入收尾阶段，石榴、三羊开泰、雪莲、孔雀、天鹅等大型主题灯组全部就位，色彩鲜亮、造型精巧，已有不少市民前来打卡拍照。 本次花灯展由库尔勒市文旅公司牵头打造，观灯路线沿孔雀河葵花桥至狮子桥滨河…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/9249954d831145a7b40e04bb203caab6.shtml",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "collected_at": "2026-12-30T15:48:56.451634+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
+        "enterprise"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dfd8cd0ddf7b56a8aecf8a99a1144125",
+      "title": "巴州“疆品出疆”活动成效显著",
+      "summary": "25日，“嗨Go巴州”迎新年促消费活动启动仪式暨巴州2026年“疆品出疆”直播带货交流活动在库尔勒举行。 活动期间，巴州依托本地电商平台“梨香生活”开设“网上年货”大礼包专区，组织货盘企业和商户集中上架年货礼盒，群众扫码即可直达线上专区，打通“线下看宣传、线上买年货”消费链路。 记者了解到，2026年“疆品出疆”直播带货活动成效显著，累计实现销售总金额1392.09万元、订单总数量85.85万单，…",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "巴音郭楞蒙古自治州人民政府",
+      "source_url": "https://www.xjbz.gov.cn/xjbz/jrbz/202612/ac385d168580445ab499bed3768093e9.shtml",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "collected_at": "2026-12-30T15:49:05.895632+00:00",
+      "region_group": "nanjiang",
+      "region": "bayin",
+      "industry_tags": [
         "enterprise"
       ],
       "content_type": "news",
