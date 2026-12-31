@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T04:09:54.232693+00:00",
-  "count": 596,
+  "generated_at": "2026-12-31T16:04:07.566921+00:00",
+  "count": 602,
   "articles": [
     {
       "id": "939d5ea5c9ad118abdb2241444ad5738",
@@ -11387,6 +11387,120 @@
       "region": null,
       "industry_tags": [
         "transport_logistics",
+        "agriculture"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a3fba12b95593139ff5e20d31f8dd090",
+      "title": "一图读懂—自治区加快推进服务业扩能提质的实施方案",
+      "summary": "",
+      "summary_source": null,
+      "source_type": "government",
+      "source_name": "新疆维吾尔自治区发展和改革委员会",
+      "source_url": "https://xjdrc.xinjiang.gov.cn/xjfgw/c108388/202606/c81210e41bcb443aab031537ef44fe4c.shtml",
+      "published_at": "2026-06-24T00:00:00+08:00",
+      "collected_at": "2026-12-31T15:57:19.191188+00:00",
+      "region_group": "quanjang",
+      "region": null,
+      "industry_tags": [],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "46ceae6e0e5bd6d25a12c4be5f8cff11",
+      "title": "信纸不厚，民生千钧 ——一封感谢信背后的和平花苑共治实践",
+      "summary": "经开区网讯（文图/杜元元） 12 月 28 日，乌鲁木齐经济技术开发区（头屯河区）中亚南路街道团结新村社区和平花苑小区业委会，将一面印有“想群众之所想急群众之所急解群众之所难”的锦旗和一封感谢信送到经开区（头区）委、区政府。信由业委会代表小区 1486 户业主送达。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/5ff55ee149984300872d81d2a21c8e62.shtml",
+      "published_at": "2026-12-31",
+      "collected_at": "2026-12-31T15:59:05.371854+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "105cbd03ba7eec114f944a67430c0a41",
+      "title": "楼顶“松绑”，居民安心 西湖街道推进“五拆”整治",
+      "summary": "经开区网讯（文图/程昌龙） 为扎实推进 “五拆”专项整治行动，持续优化人居环境，全力消除高空坠物、消防安全风险隐患， 12 月 25 日，乌鲁木齐经济技术开发区（头屯河区）西湖街道红沙滩路社区联合西湖街道行政综合执法队，在西雅美图小镇、彩虹心筑小区集中开展楼顶违法建设专项拆除整治。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c99e3ddda9cb492ba2546c42989f7e5a.shtml",
+      "published_at": "2026-12-31",
+      "collected_at": "2026-12-31T15:59:06.639038+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4ec787e7fce4eef667c4efda1b8f5d65",
+      "title": "货丰价稳人气旺，经开区节日市场烟火浓",
+      "summary": "经开区网讯（文图/李丽程昌龙） 元旦将至，乌鲁木齐经济技术开发区（头屯河区）各大市场、商超备货充足，节日消费持续升温，处处洋溢着喜庆热闹的氛围。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/c0eaa703654d4a019a1e8b434b0ccc4a.shtml",
+      "published_at": "2026-12-31",
+      "collected_at": "2026-12-31T15:59:09.044052+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b06f2a4a44ff0ddaf1f215f6a01e41ab",
+      "title": "党的二十届五中全会精神自治区百姓巡回宣讲报告会走进经开区",
+      "summary": "经开区网讯（文图/马晨曦） 近日，学习贯彻党的二十届五中全会精神自治区百姓巡回宣讲报告会走进乌鲁木齐经济技术开发区（头屯河区），先后在乌鲁木齐市第 127 中学、中亚南路街道中亚南路社区举行。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "乌鲁木齐经济技术开发区（头屯河区）",
+      "source_url": "http://www.uetd.gov.cn/jjjskfq/c119844/202612/22480c1478a94a2aa68d308b13dd677d.shtml",
+      "published_at": "2026-12-31",
+      "collected_at": "2026-12-31T15:59:10.769230+00:00",
+      "region_group": "beijiang",
+      "region": "wulumuqi",
+      "industry_tags": [
+        "development_zone"
+      ],
+      "content_type": "news",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fb628e68235eb010b7ebc846c163668c",
+      "title": "纱线飞转，她把日子织出新模样 - 县市信息",
+      "summary": "早晨，位于莎车工业园区的新疆睿沣纺织有限公司生产车间里机器轰鸣。阿曼古丽·艾则孜沿着机台边走边看，纱线、设备、人员安排，都快速过了一遍。",
+      "summary_source": "truncated",
+      "source_type": "government",
+      "source_name": "喀什地区行政公署",
+      "source_url": "https://www.kashi.gov.cn/ksdqxzgs/c106692/202612/8a903de976764cc0927e77677b070491.shtml",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "collected_at": "2026-12-31T16:01:00.545194+00:00",
+      "region_group": "nanjiang",
+      "region": "kashen",
+      "industry_tags": [
+        "development_zone",
+        "enterprise",
         "agriculture"
       ],
       "content_type": "news",
